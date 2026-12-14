@@ -22,12 +22,12 @@
 ## 架构
 
 ```
-graph.json          # 35 节点 + 依赖/契约边（来自真实收割数据 + C1-C5）
-struct_pairs.json   # 166 结构同构对（GitHub API Jaccard）
-sim_engine.py       # 规则引擎（阻塞传播/杠杆/失效传染/预算/合并）
-sim_selftest.py     # 9 断言验证引擎正确（含枢纽排除）
-sim_run.py          # 加载真实图 → 推导 → conclusions.md
-conclusions.md      # 涌现结论（本报告）
+data/graph.json     # 35 节点 + 依赖/契约边（来自真实收割数据 + C1-C5）
+data/struct_pairs.json # 166 结构同构对（GitHub API Jaccard）
+engine/sim_engine.py  # 规则引擎（阻塞传播/杠杆/失效传染/预算/合并）
+engine/sim_selftest.py # 9 断言验证引擎正确（含枢纽排除）
+engine/sim_run.py     # 加载真实图 → 推导 → docs/conclusions.md
+docs/conclusions.md   # 涌现结论（本报告）
 ```
 
 ## 设计原则
@@ -35,7 +35,7 @@ conclusions.md      # 涌现结论（本报告）
 1. **局部规则**：无「全局合并」捷径；结论只能由边传播得出。
 2. **结论服从数据**：叙述文本按实际数值生成，不硬编码故事。
 3. **枢纽识别**：喂全局的门禁/流水线不算「同类可去冗」，避免误判。
-4. **可复算**：`python sim_run.py` 重跑即得同样结论（确定性）。
+4. **可复算**：`python engine/sim_run.py` 重跑即得同样结论（确定性）。
 
 ## 诚实边界
 
