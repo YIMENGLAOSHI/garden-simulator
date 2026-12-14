@@ -1,5 +1,10 @@
 # garden-simulator · 工程相互作用模拟器
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 23 次提交 · **千界花园 · 研究线**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 > 不创新内容，只做**涌现推理**：把 37 个工程当作相互作用的系统，用局部规则推导出人工写不出的结论。
 
 ## 它解决什么
