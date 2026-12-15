@@ -43,6 +43,24 @@ docs/conclusions.md   # 涌现结论（本报告）
 - 状态取 2026-12-11 快照；随工程推进需重跑 harvest+graph。
 - 「值得合并=0」是本图下的结论；若改变枢纽判定或下游定义会变——**结论标注了前提**。
 
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `engine/` | 模拟引擎：图构建、结构对、反事实、溢出、批量运行与自检 |
+| `data/` | 图与派生结果（graph.json / derived.json / struct_pairs.json / counterfactual.json） |
+| `docs/` | 结论、反事实、溢出与 BET 说明 |
+
+## 复现命令
+
+```bash
+# 引擎自检（与 CI 一致）
+cd engine && python3 sim_selftest.py
+```
+
+**未在本机验证**：
+- `engine/sim_run.py`、`sim_bet.py`、`sim_cf.py`、`sim_graph.py`、`sim_spill.py` 把输入/输出目录硬编码为 Windows 路径 `D:\Synthesis\garden_data`，Linux 下无法直接运行，**未在本机验证**；本机只验证了自检与纯函数部分。
+
 ## 🔗 关联项目（千界花园）
 
 | 项目 | 关系 |
