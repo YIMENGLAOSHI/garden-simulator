@@ -45,17 +45,36 @@ def blocked_nodes(nodes):
     return set(n for n, s in nodes.items() if s["state"] in ("waiting_data", "waiting_external"))
 
 
-def effectively_blocked(nodes, edges):
-    """自身 blocked，或经必需边依赖某个 effectively_blocked 节点（不动点传播）。"""
+BLOCK_MODES = ("any", "all", "majority")
+
+
+def effectively_blocked(nodes, edges, mode="any"):
+    """自身 blocked，或经必需边依赖被阻塞节点（不动点传播）。
+
+    mode: any=任一上游阻塞即阻塞（旧口径）；all=全部上游阻塞才阻塞；
+          majority=阻塞上游数严格超过一半才阻塞。
+    """
+    if mode not in BLOCK_MODES:
+        raise ValueError("未知 mode=%r，可选 %s" % (mode, list(BLOCK_MODES)))
     rrev = _rev(edges, REQUIRED)
     eff = set(blocked_nodes(nodes))
     changed = True
     while changed:
         changed = False
-        for n, ups in rrev.items():
+        for n in sorted(rrev):
             if n in eff:
                 continue
-            if ups & eff:                 # 有任一必需上游被阻塞
+            ups = rrev[n]
+            hit = sum(1 for u in ups if u in eff)
+            if not hit:
+                continue
+            if mode == "any":
+                take = True
+            elif mode == "all":
+                take = hit == len(ups)
+            else:
+                take = hit * 2 > len(ups)
+            if take:
                 eff.add(n)
                 changed = True
     return eff

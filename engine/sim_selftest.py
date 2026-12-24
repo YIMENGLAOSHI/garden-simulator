@@ -131,5 +131,23 @@ cnts = [r[1] for r in rows[:4]]
 chk("threshold_monotone_edges", all(cnts[i] >= cnts[i + 1] for i in range(len(cnts) - 1)), True)
 chk("threshold_th5_subset", cnts[3] <= len(ae), True)
 
+# ---------- 阻塞语义三口径（实验 1 高估阻塞后的口径摊开） ----------
+bn = {"X": {"state": "open"}, "Y": {"state": "open"},
+      "B1": {"state": "waiting_data"}, "B2": {"state": "waiting_data"},
+      "O": {"state": "complete"}}
+be = [{"from": "B1", "to": "X", "type": "data"}, {"from": "B2", "to": "X", "type": "data"},
+      {"from": "B1", "to": "Y", "type": "data"}, {"from": "O", "to": "Y", "type": "data"}]
+chk("mode_any_blocks_partial", "Y" in E.effectively_blocked(bn, be, "any"), True)
+chk("mode_all_allows_partial", "Y" in E.effectively_blocked(bn, be, "all"), False)
+chk("mode_majority_allows_half", "Y" in E.effectively_blocked(bn, be, "majority"), False)
+chk("mode_all_blocks_full", "X" in E.effectively_blocked(bn, be, "all"), True)
+try:
+    E.effectively_blocked(bn, be, "whatever")
+    chk("mode_invalid_rejected", "no-raise", "ValueError")
+except ValueError:
+    chk("mode_invalid_rejected", "ValueError", "ValueError")
+chk("mode_default_is_any", E.effectively_blocked(bn, be),
+    E.effectively_blocked(bn, be, "any"))
+
 print("\nselftest:", "PASS" if fail == 0 else "FAIL=%d" % fail)
 raise SystemExit(0 if fail == 0 else 1)
