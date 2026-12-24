@@ -22,13 +22,22 @@
 ## 架构
 
 ```
-data/graph.json     # 35 节点 + 依赖/契约边（来自真实收割数据 + C1-C5）
+data/graph.json        # 12-11 人工建模图：35 节点 + 依赖/契约边（C1-C5）
 data/struct_pairs.json # 166 结构同构对（GitHub API Jaccard）
-engine/sim_engine.py  # 规则引擎（阻塞传播/杠杆/失效传染/预算/合并）
-engine/sim_selftest.py # 9 断言验证引擎正确（含枢纽排除）
-engine/sim_run.py     # 加载真实图 → 推导 → docs/conclusions.md
-docs/conclusions.md   # 涌现结论（本报告）
+data/graph_live.json   # 实时收割图：134 节点（新鲜度/CI/归档，来自 GitHub API）
+data/edges_live.json   # 606 条 README 正文共引用边（自动收割，可复查）
+engine/sim_engine.py   # 规则引擎（阻塞传播/杠杆/失效传染/预算/合并）
+engine/sim_selftest.py # 22 断言（含环检测、渗流、敏感性 + 负向对照）
+engine/sim_run.py      # 建模图 → 推导 → docs/conclusions.md
+engine/harvest_live.py # GitHub API 收割节点状态（owner 从 remote 推断，不写死）
+engine/harvest_edges.py# README 共引用边收割（URL 内命中＝导航，正文命中＝引用）
+engine/sim_analyze.py  # 环检测 / 渗流鲁棒性 / 结论敏感性 → docs/analysis_live.md
+docs/conclusions.md    # 建模图上的涌现结论
+docs/analysis_live.md  # 实时图上的三项分析
 ```
+
+数据目录可用 `GARDEN_DATA` 覆盖，结论文档可用 `GARDEN_DOC` 覆盖；
+默认全部落在仓内（旧版硬编码 `D:\Synthesis\garden_data`，换机即 FileNotFoundError）。
 
 ## 设计原则
 
@@ -36,12 +45,35 @@ docs/conclusions.md   # 涌现结论（本报告）
 2. **结论服从数据**：叙述文本按实际数值生成，不硬编码故事。
 3. **枢纽识别**：喂全局的门禁/流水线不算「同类可去冗」，避免误判。
 4. **可复算**：`python engine/sim_run.py` 重跑即得同样结论（确定性）。
+   这条此前**名不副实**：`simulate_budget` 的贪心候选从 `set` 迭代，并列最优时随
+   `PYTHONHASHSEED` 漂移，同一份数据两次跑出的预算表不一样。已改为 `sorted()` 候选，
+   并用 seed 0/1/7/42 各跑一次验证 `conclusions.md` sha 全同。
+
+## 实时图上的三项新分析（`engine/sim_analyze.py`）
+
+| 分析 | 口径 | 本次结果 |
+|---|---|---|
+| 环检测 | 迭代 Tarjan SCC；**互引对先剔除**（目录/横幅双向链接不构成开工顺序约束） | 606 边含 81 对互引；剩 444 单向边 → **真非对称环 1 个**：`ai-capsule → score-universal-ir → seam-audit` |
+| 渗流鲁棒性 | 40 次试验分位数；随机摘 vs 按被引度数定向摘 | GCC 减半需随机 **>90** 个 vs 定向枢纽 **20** 个（省 4.5 倍）→ 枢纽主导的无标度形态 |
+| 结论敏感性 | 边权重阈值 1/2/3/5，另测剔除索引仓 | 边数 606→286→96→26；枢纽集合在 ≥2 口径下变化（`ai-capsule` 进、`yimeng2026` 出）→ **排名对阈值敏感，口径必须先固定** |
+
+随机列 p10=p50=p90 且满足 GCC = N−k，**不是 bug**：摘掉的都是叶子，是图对随机故障免疫的证据。
 
 ## 诚实边界
 
 - 依赖边是**建模假设**（据 C1-C5 契约 + 依赖图整理），非从代码自动抽取。
 - 状态取 2026-12-11 快照；随工程推进需重跑 harvest+graph。
 - 「值得合并=0」是本图下的结论；若改变枢纽判定或下游定义会变——**结论标注了前提**。
+- **共引用边 ≠ 依赖边**。`edges_live.json` 记录的是"仓 A 的 README 正文提到了仓 B"，
+  首版混入了横幅链接噪音（739 条），区分"URL 内＝导航 / 正文＝引用"后降到 606 条。
+  它适合看结构位置，不能当作数据流依赖使用。
+- **阻塞传播规则已被真实数据打脸一次**（见 `garden-sim2real` 实验
+  `2026-12-25-garden-blocked-backtest`，预注册 `e074b2e`）：12-11 判定"被上游卡住"的
+  7 个仓，随后 14 天**全部**产生了非 `ci:` 提交。该规则系统性高估阻塞，
+  缺"可绕行/并行推进"例外，其瓶颈名单目前**不能用于排期决策**。
+- **归档不由结构位置决定**（同仓实验 `2026-12-25-structure-archival`，预注册 `f5f418c`）：
+  入度=0 的仅 3 个仓、0 个归档；14 个归档仓**全部有入边**。本账号的归档是治理动作
+  （内容收编进 `garden-registry`），引用计数预测不了它。
 
 ## 目录说明
 

@@ -270,8 +270,12 @@ def main():
 
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     open(a.out, "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
-    print("   环簇 = %d（最大 %d）  边 = %d  节点 = %d" % (
-        len(comps), max([len(c) for c in comps] or [0]), len(edges), len(nodes)))
+    print("   原始口径 SCC = %d（最大 %d，含双向导航失真）" % (
+        len(comps), max([len(c) for c in comps] or [0])))
+    print("   剔除 %d 对互引后：单向边 %d 条，真非对称环簇 = %d %s" % (
+        len(mutual), len(asym), len(a_comps),
+        ([sorted(c) for c in a_comps[:3]] if a_comps else "")))
+    print("   节点 = %d  边 = %d" % (len(nodes), len(edges)))
     print("   写出", a.out)
 
 
