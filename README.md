@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 23 次提交 · **千界花园 · 研究线**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-simulator/commits/main) · **千界花园 · 研究线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 > 不创新内容，只做**涌现推理**：把 37 个工程当作相互作用的系统，用局部规则推导出人工写不出的结论。
 
@@ -97,12 +97,12 @@ cd engine && python3 sim_selftest.py
 
 | 项目 | 关系 |
 |---|---|
-| [garden-registry](https://github.com/yimeng2026/garden-registry) | 运营登记 |
-| [urban-rural-cluster-sim](https://github.com/yimeng2026/urban-rural-cluster-sim) | 首个应用模型 |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
+| [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) | 运营登记 |
+| [urban-rural-cluster-sim](https://github.com/YIMENGLAOSHI/urban-rural-cluster-sim) | 首个应用模型 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 总目录 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
