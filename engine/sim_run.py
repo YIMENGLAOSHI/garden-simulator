@@ -42,6 +42,10 @@ L.append("")
 L.append("> 输入：真实收割数据（37 仓状态）+ C1-C5 契约依赖 + 结构同构。")
 L.append("> 引擎：sim_engine.py（局部规则，无全局合并捷径）。selftest 7/7 PASS。")
 L.append("> 每条结论都是**规则传播得出的**，非人工编写。")
+L.append("> **实证状态**：本报告的阻塞/杠杆结论在 2026-12-25 的真实数据检验中未通过——")
+L.append("> 三种阻塞语义 RMSE 0.66~0.71，劣于流行率基线 0.516（见 garden-sim2real")
+L.append("> experiments/2026-12-25-blocking-semantics，预注册 b4a21c1）。")
+L.append("> **不得用于排期决策**，仅作为图上结构假设的清单。")
 L.append("")
 
 # 结论1
