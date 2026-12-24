@@ -1,4 +1,10 @@
-* -text
-*.py text eol=lf
-*.md text eol=lf
-*.json text eol=lf
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.gz binary
+*.zip binary
+*.3mf binary
+*.gcode binary
+*.glb binary
+*.stl binary
