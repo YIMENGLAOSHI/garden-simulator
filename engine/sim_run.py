@@ -5,12 +5,25 @@ import os
 
 import sim_engine as E
 
-OUT = r"D:\Synthesis\garden_data"
-nodes, edges = E.load(os.path.join(OUT, "sim", "graph.json"))
+# 数据目录：默认仓内 data/，可用 GARDEN_DATA 覆盖（旧版硬编码 D:\\Synthesis\\... 换机即崩）
+OUT = os.environ.get("GARDEN_DATA") or os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+def _find(fname):
+    for cand in (os.path.join(DATA, fname), os.path.join(OUT, fname)):
+        if os.path.exists(cand):
+            return cand
+    raise SystemExit("缺少数据文件 %s（查过 %s\\sim 与 %s）" % (fname, OUT, OUT))
+
+
+DATA = (os.path.join(OUT, "sim")
+        if os.path.isdir(os.path.join(OUT, "sim")) else OUT)
+GRAPH = _find("graph.json")
+STRUCT = _find("struct_pairs.json")
+nodes, edges = E.load(GRAPH)
 # load() 已展开 ALL；E.edges 需要展开版
-g = json.load(open(os.path.join(OUT, "sim", "graph.json"), encoding="utf-8"))
+g = json.load(open(GRAPH, encoding="utf-8"))
 edges_x = E._expand(nodes, g["edges"])
-struct = json.load(open(os.path.join(OUT, "sim", "struct_pairs.json"), encoding="utf-8"))
+struct = json.load(open(STRUCT, encoding="utf-8"))
 
 def label(n):
     return "%s(%s)" % (n, nodes[n]["name"])
@@ -111,10 +124,13 @@ L.append("唯一真正的去冗余信号是**同因被卡**（都 waiting_data �
 L.append("")
 
 report = "\n".join(L) + "\n"
-open(os.path.join(OUT, "sim", "conclusions.md"), "w", encoding="utf-8", newline="\n").write(report)
+DOC = os.environ.get("GARDEN_DOC") or os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "conclusions.md")
+os.makedirs(os.path.dirname(DOC), exist_ok=True)
+open(DOC, "w", encoding="utf-8", newline="\n").write(report)
 json.dump({"effectively_blocked": eff, "unsound": unsound,
            "leverage": lev, "budget_curve": curve, "merge_worthy_count": len(worthy)},
-          open(os.path.join(OUT, "sim", "derived.json"), "w", encoding="utf-8"),
+          open(os.path.join(DATA, "derived.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=1)
 
 print("== 涌现结论要点 ==")

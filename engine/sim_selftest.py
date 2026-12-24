@@ -87,5 +87,49 @@ cmp3 = E.compare_strategies(nodes3, ex3)
 chk("greedy_area_le_worst", cmp3["greedy"]["area"] <= cmp3["worst"]["area"], True)
 chk("greedy_clears_first_S1", cmp3["greedy"]["order"][0], "S1")
 
+# ---------- sim_analyze：环检测 / 渗流 / 敏感性 ----------
+import sim_analyze as A
+
+# 已知环 A→B→C→A，外加一对互引 X↔Y，再加一条无害单向边 Z→A
+an = ["A", "B", "C", "X", "Y", "Z"]
+ae = [("A", "B", 1), ("B", "C", 1), ("C", "A", 1),
+      ("X", "Y", 2), ("Y", "X", 2), ("Z", "A", 1)]
+comps, loops = A.cycles(an, ae)
+sizes = sorted(len(c) for c in comps)
+chk("scc_sizes_known", sizes, [2, 3])
+chk("no_selfloop", loops, [])
+mutual = sorted({tuple(sorted((a, b))) for a, b, _ in ae if (b, a) in {(x, y) for x, y, _ in ae}})
+chk("mutual_pair_found", mutual, [("X", "Y")])
+asym = [e for e in ae if tuple(sorted((e[0], e[1]))) not in set(mutual)]
+ac, _ = A.cycles(an, asym)
+chk("asym_cycle_only_ABC", [sorted(c) for c in ac], [["A", "B", "C"]])
+# 负向对照：拆掉回边 C→A，同一批节点必须报 0 环（检测器不是永远报警）
+ae_dag = [e for e in ae if (e[0], e[1]) != ("C", "A")]
+mutual_dag = sorted({tuple(sorted((a, b))) for a, b, _ in ae_dag
+                     if (b, a) in {(x, y) for x, y, _ in ae_dag}})
+asym_dag = [e for e in ae_dag if tuple(sorted((e[0], e[1]))) not in set(mutual_dag)]
+dc, _ = A.cycles(an, asym_dag)
+chk("dag_no_cycle_NEGATIVE", dc, [])
+
+# SCC 覆盖不变式：每节点恰好出现一次
+flat = [n for c in A.scc(an, {v: sorted({b for a, b, _ in ae if a == v}) for v in an})
+        for n in c]
+chk("scc_partition_exact", sorted(flat), sorted(an))
+
+# 渗流：星形图上，摘枢纽 vs 摘叶子
+sn = ["H"] + ["L%d" % i for i in range(8)]
+se = [("L%d" % i, "H", 1) for i in range(8)]
+pr = A.percolation(sn, se, [1, 2], seed=7, trials=12)
+chk("star_hub_strike_collapses", pr["hub"]["p50"][1], 1)
+chk("star_leaf_strike_holds", pr["random"]["p50"][1], 8)
+pr2 = A.percolation(sn, se, [1, 2], seed=7, trials=12)
+chk("percolation_seed_deterministic", pr2["hub"]["p50"], pr["hub"]["p50"])
+
+# 敏感性：阈值升高，边数只能不增
+rows, h_all, h_th2 = A.sensitivity(an + ["W"], ae + [("W", "A", 1)])
+cnts = [r[1] for r in rows[:4]]
+chk("threshold_monotone_edges", all(cnts[i] >= cnts[i + 1] for i in range(len(cnts) - 1)), True)
+chk("threshold_th5_subset", cnts[3] <= len(ae), True)
+
 print("\nselftest:", "PASS" if fail == 0 else "FAIL=%d" % fail)
 raise SystemExit(0 if fail == 0 else 1)

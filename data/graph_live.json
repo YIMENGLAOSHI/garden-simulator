@@ -1,0 +1,5648 @@
+{
+ "harvested_at": "2026-12-24T23:09:38Z",
+ "owner": "YIMENGLAOSHI",
+ "node_count": 134,
+ "stale_threshold_days": 7,
+ "state_counts": {
+  "open": 48,
+  "stale": 72,
+  "archived": 14,
+  "unknown": 0
+ },
+ "edge_count": 606,
+ "edge_provenance": "README 正文共引用（自动收割，可复查；非人工臆造，也不等同必需依赖）",
+ "nodes": {
+  "bloombloomgarden": {
+   "name": "bloombloomgarden",
+   "state": "open",
+   "pushed_at": "2026-12-24T22:44:37Z",
+   "last_real_push": "2026-12-24T22:40:48Z",
+   "real_age_days": -0.4,
+   "language": "TypeScript",
+   "size_kb": 96384,
+   "fork": false,
+   "ci": true
+  },
+  "vehicle-universal-ir": {
+   "name": "vehicle-universal-ir",
+   "state": "open",
+   "pushed_at": "2026-12-24T22:30:11Z",
+   "last_real_push": "2026-12-24T22:30:07Z",
+   "real_age_days": -0.4,
+   "language": "Python",
+   "size_kb": 62,
+   "fork": false,
+   "ci": true
+  },
+  "yimeng2026.github.io": {
+   "name": "yimeng2026.github.io",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:44:46Z",
+   "last_real_push": "2026-12-15T06:57:59Z",
+   "real_age_days": -10.0,
+   "language": "HTML",
+   "size_kb": 6,
+   "fork": false
+  },
+  "yimeng2026": {
+   "name": "yimeng2026",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:44:41Z",
+   "last_real_push": "2026-12-23T03:14:52Z",
+   "real_age_days": -2.2,
+   "language": "Python",
+   "size_kb": 980,
+   "fork": false,
+   "ci": true
+  },
+  "urban-rural-cluster-sim": {
+   "name": "urban-rural-cluster-sim",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:44:35Z",
+   "last_real_push": "2026-12-19T02:31:12Z",
+   "real_age_days": -6.2,
+   "language": "Python",
+   "size_kb": 63451,
+   "fork": false,
+   "ci": true
+  },
+  "TOE-SYLVA": {
+   "name": "TOE-SYLVA",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:44:30Z",
+   "last_real_push": "2026-12-24T11:55:09Z",
+   "real_age_days": -0.8,
+   "language": "Lean",
+   "size_kb": 390912,
+   "fork": false,
+   "ci": true
+  },
+  "sylva-vea": {
+   "name": "sylva-vea",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:44:24Z",
+   "last_real_push": "2026-12-19T02:31:03Z",
+   "real_age_days": -6.2,
+   "language": "Python",
+   "size_kb": 91,
+   "fork": false,
+   "ci": true
+  },
+  "sylva-sva": {
+   "name": "sylva-sva",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:44:19Z",
+   "last_real_push": "2026-12-19T02:30:58Z",
+   "real_age_days": -6.2,
+   "language": "Python",
+   "size_kb": 75,
+   "fork": false,
+   "ci": true
+  },
+  "sylva-sfra": {
+   "name": "sylva-sfra",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:44:14Z",
+   "last_real_push": "2026-12-15T06:58:17Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 34233,
+   "fork": false
+  },
+  "sylva-ctia": {
+   "name": "sylva-ctia",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:44:08Z",
+   "last_real_push": "2026-12-15T06:58:15Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 983,
+   "fork": false
+  },
+  "sylva-compile-baseline": {
+   "name": "sylva-compile-baseline",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:44:03Z",
+   "last_real_push": "2026-12-15T05:50:41Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 192,
+   "fork": false
+  },
+  "surgical-robot-audit": {
+   "name": "surgical-robot-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:43:58Z",
+   "last_real_push": "2026-12-22T14:17:19Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 15,
+   "fork": false,
+   "ci": true
+  },
+  "solid-state-audit": {
+   "name": "solid-state-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:43:53Z",
+   "last_real_push": "2026-12-22T09:12:25Z",
+   "real_age_days": -2.9,
+   "language": "Python",
+   "size_kb": 13,
+   "fork": false,
+   "ci": true
+  },
+  "semi-equip-audit": {
+   "name": "semi-equip-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:43:48Z",
+   "last_real_push": "2026-12-22T12:28:30Z",
+   "real_age_days": -2.8,
+   "language": "Python",
+   "size_kb": 16,
+   "fork": false,
+   "ci": true
+  },
+  "score-universal-ir": {
+   "name": "score-universal-ir",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:43:42Z",
+   "last_real_push": "2026-12-20T16:20:09Z",
+   "real_age_days": -4.6,
+   "language": "Python",
+   "size_kb": 2085544,
+   "fork": false,
+   "ci": true
+  },
+  "scholar-ip-kit": {
+   "name": "scholar-ip-kit",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:43:36Z",
+   "last_real_push": "2026-12-15T15:49:56Z",
+   "real_age_days": -9.6,
+   "language": "Python",
+   "size_kb": 67,
+   "fork": false
+  },
+  "scale-origination-killtest": {
+   "name": "scale-origination-killtest",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:43:08Z",
+   "last_real_push": "2026-12-14T23:24:24Z",
+   "real_age_days": -10.3,
+   "language": "Python",
+   "size_kb": 39,
+   "fork": false
+  },
+  "ria-lint": {
+   "name": "ria-lint",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:43:03Z",
+   "last_real_push": "2026-12-15T05:51:02Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 186,
+   "fork": false
+  },
+  "ria-instruments": {
+   "name": "ria-instruments",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:58Z",
+   "last_real_push": "2026-12-15T07:01:15Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 292,
+   "fork": false
+  },
+  "research-os": {
+   "name": "research-os",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:42:53Z",
+   "last_real_push": "2026-12-23T07:00:30Z",
+   "real_age_days": -2.0,
+   "language": "Python",
+   "size_kb": 70,
+   "fork": false,
+   "ci": true
+  },
+  "proof-kernel-m0": {
+   "name": "proof-kernel-m0",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:42:48Z",
+   "last_real_push": "2026-12-22T14:37:52Z",
+   "real_age_days": -2.7,
+   "language": "Lean",
+   "size_kb": 108,
+   "fork": false,
+   "ci": true
+  },
+  "product-forge": {
+   "name": "product-forge",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:43Z",
+   "last_real_push": "2026-12-16T18:27:42Z",
+   "real_age_days": -8.5,
+   "language": "Python",
+   "size_kb": 1642,
+   "fork": false
+  },
+  "petro-templates": {
+   "name": "petro-templates",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:38Z",
+   "last_real_push": "2026-12-15T06:57:52Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 13,
+   "fork": false
+  },
+  "petro-saf": {
+   "name": "petro-saf",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:33Z",
+   "last_real_push": "2026-12-15T05:51:50Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 36,
+   "fork": false
+  },
+  "petro-registry": {
+   "name": "petro-registry",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:28Z",
+   "last_real_push": "2026-12-15T15:04:35Z",
+   "real_age_days": -9.7,
+   "language": "Python",
+   "size_kb": 21,
+   "fork": false
+  },
+  "petro-ptx-modeling": {
+   "name": "petro-ptx-modeling",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:23Z",
+   "last_real_push": "2026-12-15T07:15:27Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 42,
+   "fork": false
+  },
+  "petro-plastic-recycling": {
+   "name": "petro-plastic-recycling",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:17Z",
+   "last_real_push": "2026-12-15T05:51:43Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 47,
+   "fork": false
+  },
+  "petro-metal-fuel": {
+   "name": "petro-metal-fuel",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:12Z",
+   "last_real_push": "2026-12-15T05:51:41Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 36,
+   "fork": false
+  },
+  "petro-mes-photosynthesis": {
+   "name": "petro-mes-photosynthesis",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:07Z",
+   "last_real_push": "2026-12-15T05:51:39Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 37,
+   "fork": false
+  },
+  "petro-mda": {
+   "name": "petro-mda",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:42:02Z",
+   "last_real_push": "2026-12-15T05:51:37Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 36,
+   "fork": false
+  },
+  "petro-lignin-aromatics": {
+   "name": "petro-lignin-aromatics",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:56Z",
+   "last_real_push": "2026-12-15T05:51:35Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 46,
+   "fork": false
+  },
+  "petro-index": {
+   "name": "petro-index",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:50Z",
+   "last_real_push": "2026-12-15T15:05:04Z",
+   "real_age_days": -9.7,
+   "language": "Python",
+   "size_kb": 31,
+   "fork": false
+  },
+  "petro-green-h2-nh3": {
+   "name": "petro-green-h2-nh3",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:45Z",
+   "last_real_push": "2026-12-15T07:15:25Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 37,
+   "fork": false
+  },
+  "petro-geothermal": {
+   "name": "petro-geothermal",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:40Z",
+   "last_real_push": "2026-12-15T07:15:23Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 40,
+   "fork": false
+  },
+  "petro-dac-cu": {
+   "name": "petro-dac-cu",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:35Z",
+   "last_real_push": "2026-12-15T07:15:21Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 38,
+   "fork": false
+  },
+  "petro-crosswalk": {
+   "name": "petro-crosswalk",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:30Z",
+   "last_real_push": "2026-12-15T06:57:57Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 8,
+   "fork": false
+  },
+  "petro-co2-utilization": {
+   "name": "petro-co2-utilization",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:25Z",
+   "last_real_push": "2026-12-15T07:15:19Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 47,
+   "fork": false
+  },
+  "petro-bio-platform": {
+   "name": "petro-bio-platform",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:19Z",
+   "last_real_push": "2026-12-15T05:51:21Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 38,
+   "fork": false
+  },
+  "other-med-literature": {
+   "name": "other-med-literature",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:41:14Z",
+   "last_real_push": "2026-12-21T09:26:03Z",
+   "real_age_days": -3.9,
+   "language": "HTML",
+   "size_kb": 1286934,
+   "fork": false,
+   "ci": true
+  },
+  "onefact": {
+   "name": "onefact",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:41:09Z",
+   "last_real_push": "2026-12-15T04:41:38Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 145,
+   "fork": false
+  },
+  "njmu-literature": {
+   "name": "njmu-literature",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:41:03Z",
+   "last_real_push": "2026-12-19T12:42:49Z",
+   "real_age_days": -5.8,
+   "language": "HTML",
+   "size_kb": 1406590,
+   "fork": false,
+   "ci": true
+  },
+  "minilidar-supply-audit": {
+   "name": "minilidar-supply-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:58Z",
+   "last_real_push": "2026-12-22T15:04:18Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 10,
+   "fork": false,
+   "ci": true
+  },
+  "medimaging-audit": {
+   "name": "medimaging-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:53Z",
+   "last_real_push": "2026-12-22T22:12:01Z",
+   "real_age_days": -2.4,
+   "language": "Python",
+   "size_kb": 25,
+   "fork": false,
+   "ci": true
+  },
+  "materials-ria-audit": {
+   "name": "materials-ria-audit",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:40:48Z",
+   "last_real_push": "2026-12-15T07:14:05Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 221,
+   "fork": false
+  },
+  "leo-constellation-audit": {
+   "name": "leo-constellation-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:43Z",
+   "last_real_push": "2026-12-22T14:07:46Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 12,
+   "fork": false,
+   "ci": true
+  },
+  "hydrogen-lcoh": {
+   "name": "hydrogen-lcoh",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:37Z",
+   "last_real_push": "2026-12-22T13:55:18Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 19,
+   "fork": false,
+   "ci": true
+  },
+  "humanoid-joint-bench": {
+   "name": "humanoid-joint-bench",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:32Z",
+   "last_real_push": "2026-12-22T12:24:12Z",
+   "real_age_days": -2.8,
+   "language": "Python",
+   "size_kb": 18,
+   "fork": false,
+   "ci": true
+  },
+  "hopto-audit": {
+   "name": "hopto-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:27Z",
+   "last_real_push": "2026-12-22T15:06:43Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 11,
+   "fork": false,
+   "ci": true
+  },
+  "hoptether": {
+   "name": "hoptether",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:22Z",
+   "last_real_push": "2026-12-22T22:12:01Z",
+   "real_age_days": -2.4,
+   "language": "Python",
+   "size_kb": 21,
+   "fork": false,
+   "ci": true
+  },
+  "hop-damping-sweep": {
+   "name": "hop-damping-sweep",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:17Z",
+   "last_real_push": "2026-12-22T14:46:13Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 14,
+   "fork": false,
+   "ci": true
+  },
+  "heng": {
+   "name": "heng",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:12Z",
+   "last_real_push": "2026-12-24T07:03:15Z",
+   "real_age_days": -1.0,
+   "language": "Python",
+   "size_kb": 67,
+   "fork": false,
+   "ci": true
+  },
+  "genome-evolution-platform": {
+   "name": "genome-evolution-platform",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:40:07Z",
+   "last_real_push": "2026-12-23T06:53:48Z",
+   "real_age_days": -2.0,
+   "language": "Python",
+   "size_kb": 18339,
+   "fork": false,
+   "ci": true
+  },
+  "garden-xai-falsify": {
+   "name": "garden-xai-falsify",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:40:02Z",
+   "last_real_push": "2026-12-15T07:15:17Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 21,
+   "fork": false
+  },
+  "garden-vo2": {
+   "name": "garden-vo2",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:57Z",
+   "last_real_push": "2026-12-15T07:15:14Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 47,
+   "fork": false
+  },
+  "garden-templates": {
+   "name": "garden-templates",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:52Z",
+   "last_real_push": "2026-12-15T07:15:11Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 21,
+   "fork": false
+  },
+  "garden-survey": {
+   "name": "garden-survey",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:47Z",
+   "last_real_push": "2026-12-15T07:15:09Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 33,
+   "fork": false
+  },
+  "garden-stage-gate": {
+   "name": "garden-stage-gate",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:41Z",
+   "last_real_push": "2026-12-15T07:15:07Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 52,
+   "fork": false
+  },
+  "garden-sindy-null": {
+   "name": "garden-sindy-null",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:36Z",
+   "last_real_push": "2026-12-15T07:15:02Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 29,
+   "fork": false
+  },
+  "garden-simulator": {
+   "name": "garden-simulator",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:31Z",
+   "last_real_push": "2026-12-15T07:15:00Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 53,
+   "fork": false
+  },
+  "garden-sim2real": {
+   "name": "garden-sim2real",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:26Z",
+   "last_real_push": "2026-12-15T07:14:58Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 31,
+   "fork": false
+  },
+  "garden-registry": {
+   "name": "garden-registry",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:21Z",
+   "last_real_push": "2026-12-16T07:32:58Z",
+   "real_age_days": -9.0,
+   "language": "Python",
+   "size_kb": 93,
+   "fork": false
+  },
+  "garden-qsafe-edge": {
+   "name": "garden-qsafe-edge",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:15Z",
+   "last_real_push": "2026-12-15T07:14:53Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 28,
+   "fork": false
+  },
+  "garden-pipeline": {
+   "name": "garden-pipeline",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:39:10Z",
+   "last_real_push": "2026-12-15T07:14:51Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 23,
+   "fork": false
+  },
+  "garden-opt-baseline": {
+   "name": "garden-opt-baseline",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:38:42Z",
+   "last_real_push": "2026-12-15T07:14:49Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 31,
+   "fork": false
+  },
+  "garden-opendata-test": {
+   "name": "garden-opendata-test",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:38:37Z",
+   "last_real_push": "2026-12-15T07:14:47Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 22,
+   "fork": false
+  },
+  "garden-openbim-adapter": {
+   "name": "garden-openbim-adapter",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:38:32Z",
+   "last_real_push": "2026-12-22T12:15:38Z",
+   "real_age_days": -2.8,
+   "language": "Python",
+   "size_kb": 22072,
+   "fork": false,
+   "ci": true
+  },
+  "garden-nv-char": {
+   "name": "garden-nv-char",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:38:27Z",
+   "last_real_push": "2026-12-15T07:14:42Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 43,
+   "fork": false
+  },
+  "garden-null-registry": {
+   "name": "garden-null-registry",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:38:22Z",
+   "last_real_push": "2026-12-15T07:14:40Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 69,
+   "fork": false
+  },
+  "garden-index": {
+   "name": "garden-index",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:38:04Z",
+   "last_real_push": "2026-12-24T20:38:03Z",
+   "real_age_days": -0.4,
+   "language": "Python",
+   "size_kb": 190,
+   "fork": false,
+   "ci": true
+  },
+  "garden-meta-audit": {
+   "name": "garden-meta-audit",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:37:53Z",
+   "last_real_push": "2026-12-15T07:14:38Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 44,
+   "fork": false
+  },
+  "garden-memristor": {
+   "name": "garden-memristor",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:37:48Z",
+   "last_real_push": "2026-12-15T07:14:36Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 46,
+   "fork": false
+  },
+  "garden-medfalsify": {
+   "name": "garden-medfalsify",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:37:42Z",
+   "last_real_push": "2026-12-15T07:14:34Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 36,
+   "fork": false
+  },
+  "garden-matfalsify": {
+   "name": "garden-matfalsify",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:37:37Z",
+   "last_real_push": "2026-12-15T07:14:31Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 29,
+   "fork": false
+  },
+  "garden-leakcheck": {
+   "name": "garden-leakcheck",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:37:32Z",
+   "last_real_push": "2026-12-15T07:14:29Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 36,
+   "fork": false
+  },
+  "garden-imaging-audit": {
+   "name": "garden-imaging-audit",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:37:22Z",
+   "last_real_push": "2026-12-15T07:14:25Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 61,
+   "fork": false
+  },
+  "garden-gatekeeper": {
+   "name": "garden-gatekeeper",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:37:17Z",
+   "last_real_push": "2026-12-15T07:14:23Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 47,
+   "fork": false
+  },
+  "garden-freecad-adapter": {
+   "name": "garden-freecad-adapter",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:37:12Z",
+   "last_real_push": "2026-12-22T11:50:25Z",
+   "real_age_days": -2.8,
+   "language": "Python",
+   "size_kb": 88,
+   "fork": false,
+   "ci": true
+  },
+  "garden-forecast-null": {
+   "name": "garden-forecast-null",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:37:07Z",
+   "last_real_push": "2026-12-15T07:14:21Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 35,
+   "fork": false
+  },
+  "garden-feasibility": {
+   "name": "garden-feasibility",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:37:02Z",
+   "last_real_push": "2026-12-23T03:35:31Z",
+   "real_age_days": -2.1,
+   "language": "Python",
+   "size_kb": 240,
+   "fork": false,
+   "ci": true
+  },
+  "garden-fcf": {
+   "name": "garden-fcf",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:57Z",
+   "last_real_push": "2026-12-15T07:14:17Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 38,
+   "fork": false
+  },
+  "garden-entropy-protocol": {
+   "name": "garden-entropy-protocol",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:52Z",
+   "last_real_push": "2026-12-15T07:14:15Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 35,
+   "fork": false
+  },
+  "garden-enclosure": {
+   "name": "garden-enclosure",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:47Z",
+   "last_real_push": "2026-12-15T07:14:12Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 51,
+   "fork": false
+  },
+  "garden-device-briefs": {
+   "name": "garden-device-briefs",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:41Z",
+   "last_real_push": "2026-12-15T07:14:09Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 4283,
+   "fork": false
+  },
+  "garden-demo": {
+   "name": "garden-demo",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:36Z",
+   "last_real_push": "2026-12-15T15:04:53Z",
+   "real_age_days": -9.7,
+   "language": "Dockerfile",
+   "size_kb": 18,
+   "fork": false
+  },
+  "garden-crosswalk": {
+   "name": "garden-crosswalk",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:31Z",
+   "last_real_push": "2026-12-15T07:14:05Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 24,
+   "fork": false
+  },
+  "garden-contamination": {
+   "name": "garden-contamination",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:25Z",
+   "last_real_push": "2026-12-15T07:14:03Z",
+   "real_age_days": -10.0,
+   "language": "Python",
+   "size_kb": 32,
+   "fork": false
+  },
+  "garden-claimcheck": {
+   "name": "garden-claimcheck",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:20Z",
+   "last_real_push": "2026-12-15T15:05:11Z",
+   "real_age_days": -9.7,
+   "language": "Python",
+   "size_kb": 41,
+   "fork": false
+  },
+  "garden-cea": {
+   "name": "garden-cea",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:15Z",
+   "last_real_push": "2026-12-15T15:04:12Z",
+   "real_age_days": -9.7,
+   "language": "Dockerfile",
+   "size_kb": 1682,
+   "fork": false
+  },
+  "garden-cases": {
+   "name": "garden-cases",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:09Z",
+   "last_real_push": "2026-12-15T15:03:44Z",
+   "real_age_days": -9.7,
+   "language": "TeX",
+   "size_kb": 94,
+   "fork": false
+  },
+  "garden-benchmark": {
+   "name": "garden-benchmark",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:36:04Z",
+   "last_real_push": "2026-12-15T15:03:14Z",
+   "real_age_days": -9.7,
+   "language": "Python",
+   "size_kb": 35,
+   "fork": false
+  },
+  "garden-baserate": {
+   "name": "garden-baserate",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:35:59Z",
+   "last_real_push": "2026-12-15T15:03:00Z",
+   "real_age_days": -9.7,
+   "language": "Python",
+   "size_kb": 35,
+   "fork": false
+  },
+  "garden-audit-live": {
+   "name": "garden-audit-live",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:35:54Z",
+   "last_real_push": "2026-12-15T15:02:23Z",
+   "real_age_days": -9.7,
+   "language": "Python",
+   "size_kb": 45,
+   "fork": false
+  },
+  "garden-archive-decision": {
+   "name": "garden-archive-decision",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:35:49Z",
+   "last_real_push": "2026-12-15T07:13:50Z",
+   "real_age_days": -10.0,
+   "language": "Dockerfile",
+   "size_kb": 26,
+   "fork": false
+  },
+  "garden-adapter-core": {
+   "name": "garden-adapter-core",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:35:44Z",
+   "last_real_push": "2026-12-22T12:06:35Z",
+   "real_age_days": -2.8,
+   "language": "Python",
+   "size_kb": 28,
+   "fork": false,
+   "ci": true
+  },
+  "fyp109-map": {
+   "name": "fyp109-map",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:35:39Z",
+   "last_real_push": "2026-12-15T15:36:33Z",
+   "real_age_days": -9.6,
+   "language": "Python",
+   "size_kb": 96,
+   "fork": false
+  },
+  "flow-topological-storage": {
+   "name": "flow-topological-storage",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:35:34Z",
+   "last_real_push": "2026-12-22T22:12:00Z",
+   "real_age_days": -2.4,
+   "language": "Python",
+   "size_kb": 158,
+   "fork": false,
+   "ci": true
+  },
+  "flora-vcell-audit": {
+   "name": "flora-vcell-audit",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:35:29Z",
+   "last_real_push": "2026-12-14T23:21:12Z",
+   "real_age_days": -10.3,
+   "language": "Python",
+   "size_kb": 863,
+   "fork": false
+  },
+  "evtol-cost-audit": {
+   "name": "evtol-cost-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:35:24Z",
+   "last_real_push": "2026-12-22T15:01:23Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 12,
+   "fork": false,
+   "ci": true
+  },
+  "eda-coverage-audit": {
+   "name": "eda-coverage-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:35:19Z",
+   "last_real_push": "2026-12-22T13:58:32Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 13,
+   "fork": false,
+   "ci": true
+  },
+  "drug-line": {
+   "name": "drug-line",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:35:14Z",
+   "last_real_push": "2026-12-19T02:31:23Z",
+   "real_age_days": -6.2,
+   "language": "Python",
+   "size_kb": 619,
+   "fork": false,
+   "ci": true
+  },
+  "delivery-os": {
+   "name": "delivery-os",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:34:20Z",
+   "last_real_push": "2026-12-15T15:37:44Z",
+   "real_age_days": -9.6,
+   "language": "Python",
+   "size_kb": 98,
+   "fork": false
+  },
+  "degeneracy-phase-study": {
+   "name": "degeneracy-phase-study",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:34:15Z",
+   "last_real_push": "2026-12-23T03:32:25Z",
+   "real_age_days": -2.1,
+   "language": "Python",
+   "size_kb": 21,
+   "fork": false,
+   "ci": true
+  },
+  "ctdna-modeling": {
+   "name": "ctdna-modeling",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:34:10Z",
+   "last_real_push": "2026-12-18T05:03:00Z",
+   "real_age_days": -7.1,
+   "language": "Python",
+   "size_kb": 2450,
+   "fork": false
+  },
+  "conformance-kit": {
+   "name": "conformance-kit",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:34:00Z",
+   "last_real_push": "2026-12-15T15:53:53Z",
+   "real_age_days": -9.6,
+   "language": "Python",
+   "size_kb": 299,
+   "fork": false
+  },
+  "claim-proof-graph": {
+   "name": "claim-proof-graph",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:33:55Z",
+   "last_real_push": "2026-12-23T03:27:41Z",
+   "real_age_days": -2.2,
+   "language": "Python",
+   "size_kb": 98,
+   "fork": false,
+   "ci": true
+  },
+  "CDSI": {
+   "name": "CDSI",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:33:50Z",
+   "last_real_push": "2026-12-20T16:22:34Z",
+   "real_age_days": -4.6,
+   "language": "Python",
+   "size_kb": 548,
+   "fork": false,
+   "ci": true
+  },
+  "cavewire": {
+   "name": "cavewire",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:33:45Z",
+   "last_real_push": "2026-12-22T11:56:40Z",
+   "real_age_days": -2.8,
+   "language": "Python",
+   "size_kb": 10,
+   "fork": false,
+   "ci": true
+  },
+  "caveofdr-sim": {
+   "name": "caveofdr-sim",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:33:39Z",
+   "last_real_push": "2026-12-22T14:57:28Z",
+   "real_age_days": -2.7,
+   "language": "Python",
+   "size_kb": 14,
+   "fork": false,
+   "ci": true
+  },
+  "cavegs-audit": {
+   "name": "cavegs-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:33:34Z",
+   "last_real_push": "2026-12-22T11:54:14Z",
+   "real_age_days": -2.8,
+   "language": "Python",
+   "size_kb": 10,
+   "fork": false,
+   "ci": true
+  },
+  "cave-slam-bench": {
+   "name": "cave-slam-bench",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:33:29Z",
+   "last_real_push": "2026-12-22T11:51:10Z",
+   "real_age_days": -2.8,
+   "language": "Python",
+   "size_kb": 32,
+   "fork": false,
+   "ci": true
+  },
+  "bloom-scores": {
+   "name": "bloom-scores",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:33:23Z",
+   "last_real_push": "2026-12-15T09:21:52Z",
+   "real_age_days": -9.9,
+   "language": "Python",
+   "size_kb": 242716,
+   "fork": false
+  },
+  "axiom-debt-dashboard": {
+   "name": "axiom-debt-dashboard",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:33:18Z",
+   "last_real_push": "2026-12-23T03:23:46Z",
+   "real_age_days": -2.2,
+   "language": "Python",
+   "size_kb": 35,
+   "fork": false,
+   "ci": true
+  },
+  "atg-interface-deconstruction": {
+   "name": "atg-interface-deconstruction",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:33:13Z",
+   "last_real_push": "2026-12-24T11:55:34Z",
+   "real_age_days": -0.8,
+   "language": "Python",
+   "size_kb": 432,
+   "fork": false,
+   "ci": true
+  },
+  "ai-revit-refactored": {
+   "name": "ai-revit-refactored",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:33:07Z",
+   "last_real_push": "2026-12-16T06:32:03Z",
+   "real_age_days": -9.0,
+   "language": "Python",
+   "size_kb": 3210,
+   "fork": false
+  },
+  "ai-lean-math": {
+   "name": "ai-lean-math",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:32:39Z",
+   "last_real_push": "2026-12-21T12:13:00Z",
+   "real_age_days": -3.8,
+   "language": "Python",
+   "size_kb": 21,
+   "fork": false,
+   "ci": true
+  },
+  "ai-compute-audit": {
+   "name": "ai-compute-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:32:33Z",
+   "last_real_push": "2026-12-22T09:12:35Z",
+   "real_age_days": -2.9,
+   "language": "Python",
+   "size_kb": 13,
+   "fork": false,
+   "ci": true
+  },
+  "ai-capsule": {
+   "name": "ai-capsule",
+   "state": "stale",
+   "pushed_at": "2026-12-24T20:32:28Z",
+   "last_real_push": "2026-12-15T04:41:35Z",
+   "real_age_days": -10.1,
+   "language": "Python",
+   "size_kb": 88,
+   "fork": false
+  },
+  "evidence-schema": {
+   "name": "evidence-schema",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:29:09Z",
+   "last_real_push": "2026-12-24T20:29:06Z",
+   "real_age_days": -0.4,
+   "language": "Python",
+   "size_kb": 14116,
+   "fork": false,
+   "ci": true
+  },
+  "seam-audit": {
+   "name": "seam-audit",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:29:06Z",
+   "last_real_push": "2026-12-24T20:29:03Z",
+   "real_age_days": -0.4,
+   "language": "Python",
+   "size_kb": 110,
+   "fork": false,
+   "ci": true
+  },
+  "bioir-spec": {
+   "name": "bioir-spec",
+   "state": "open",
+   "pushed_at": "2026-12-24T20:29:03Z",
+   "last_real_push": "2026-12-24T20:29:00Z",
+   "real_age_days": -0.4,
+   "language": "Python",
+   "size_kb": 216,
+   "fork": false,
+   "ci": true
+  },
+  "node-chwirut-holdout": {
+   "name": "node-chwirut-holdout",
+   "state": "archived",
+   "pushed_at": "2026-12-19T02:31:37Z",
+   "last_real_push": "2026-12-19T02:31:37Z",
+   "real_age_days": -6.2,
+   "language": "Python",
+   "size_kb": 20,
+   "fork": false
+  },
+  "frontier-breakthrough": {
+   "name": "frontier-breakthrough",
+   "state": "archived",
+   "pushed_at": "2026-12-19T02:31:32Z",
+   "last_real_push": "2026-12-19T02:31:32Z",
+   "real_age_days": -6.2,
+   "language": "Python",
+   "size_kb": 58114,
+   "fork": false
+  },
+  "garden-evidence-chain": {
+   "name": "garden-evidence-chain",
+   "state": "archived",
+   "pushed_at": "2026-12-19T02:30:54Z",
+   "last_real_push": "2026-12-19T02:30:54Z",
+   "real_age_days": -6.2,
+   "language": null,
+   "size_kb": 11,
+   "fork": false
+  },
+  "garden-self-audit": {
+   "name": "garden-self-audit",
+   "state": "archived",
+   "pushed_at": "2026-12-19T02:30:50Z",
+   "last_real_push": "2026-12-19T02:30:50Z",
+   "real_age_days": -6.2,
+   "language": null,
+   "size_kb": 14,
+   "fork": false
+  },
+  "toe-verification": {
+   "name": "toe-verification",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:13:48Z",
+   "last_real_push": "2026-12-14T01:13:48Z",
+   "real_age_days": -11.2,
+   "language": "Python",
+   "size_kb": 81,
+   "fork": false
+  },
+  "sylva-proven-corpus": {
+   "name": "sylva-proven-corpus",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:13:29Z",
+   "last_real_push": "2026-12-14T01:13:29Z",
+   "real_age_days": -11.2,
+   "language": "Lean",
+   "size_kb": 149606,
+   "fork": false
+  },
+  "sylva-papers": {
+   "name": "sylva-papers",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:13:23Z",
+   "last_real_push": "2026-12-14T01:13:23Z",
+   "real_age_days": -11.2,
+   "language": null,
+   "size_kb": 2,
+   "fork": false
+  },
+  "sylva-cnf-theory": {
+   "name": "sylva-cnf-theory",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:13:16Z",
+   "last_real_push": "2026-12-14T01:13:16Z",
+   "real_age_days": -11.2,
+   "language": null,
+   "size_kb": 2,
+   "fork": false
+  },
+  "observer-method-gardener": {
+   "name": "observer-method-gardener",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:13:10Z",
+   "last_real_push": "2026-12-14T01:13:10Z",
+   "real_age_days": -11.2,
+   "language": "Python",
+   "size_kb": 4133,
+   "fork": false
+  },
+  "node-fatigue-surrogate": {
+   "name": "node-fatigue-surrogate",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:13:03Z",
+   "last_real_push": "2026-12-14T01:13:03Z",
+   "real_age_days": -11.2,
+   "language": "Python",
+   "size_kb": 12,
+   "fork": false
+  },
+  "garden-widgets": {
+   "name": "garden-widgets",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:12:38Z",
+   "last_real_push": "2026-12-14T01:12:38Z",
+   "real_age_days": -11.2,
+   "language": "HTML",
+   "size_kb": 1753,
+   "fork": false
+  },
+  "garden-ecosystem": {
+   "name": "garden-ecosystem",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:12:06Z",
+   "last_real_push": "2026-12-14T01:12:06Z",
+   "real_age_days": -11.2,
+   "language": "Python",
+   "size_kb": 139947,
+   "fork": false
+  },
+  "PFE": {
+   "name": "PFE",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:11:53Z",
+   "last_real_push": "2026-12-14T01:11:53Z",
+   "real_age_days": -11.2,
+   "language": "Lean",
+   "size_kb": 120235,
+   "fork": false
+  },
+  "FLORA": {
+   "name": "FLORA",
+   "state": "archived",
+   "pushed_at": "2026-12-14T01:11:46Z",
+   "last_real_push": "2026-12-14T01:11:46Z",
+   "real_age_days": -11.2,
+   "language": "Python",
+   "size_kb": 254,
+   "fork": false
+  }
+ },
+ "edges": [
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 18,
+   "sample": "| [`protocol/`](protocol/) | 与 TOE-SYLVA `b138dcea` 同源的协议、探测器与 TOE 原文 |"
+  },
+  {
+   "from": "PFE",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 17,
+   "sample": "> **🔒 本仓已归档（只读）** · `Lean` · 最后推送 2026-11-28 · 251 次提交 · **地基线 · TOE-SYLVA**"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 17,
+   "sample": "地基线 `TOE-SYLVA → PFE / FLORA` ｜ 工程线 `BloomBloomGarden` ｜ 审计工具族 ｜ 工具产品 `ai-capsule / onefact / seam-audit`"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 14,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "bloombloomgarden",
+   "kind": "ref",
+   "mentions": 11,
+   "sample": "地基线 `TOE-SYLVA → PFE / FLORA` ｜ 工程线 `BloomBloomGarden` ｜ 审计工具族 ｜ 工具产品 `ai-capsule / onefact / seam-audit`"
+  },
+  {
+   "from": "materials-ria-audit",
+   "to": "ria-lint",
+   "kind": "ref",
+   "mentions": 10,
+   "sample": "pip install \"ria-lint==0.5.0\"  # 判据引擎单一事实源"
+  },
+  {
+   "from": "sylva-compile-baseline",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 10,
+   "sample": "> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 60 次提交 · **地基线 · TOE-SYLVA**"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "ai-capsule",
+   "kind": "ref",
+   "mentions": 9,
+   "sample": "地基线 `TOE-SYLVA → PFE / FLORA` ｜ 工程线 `BloomBloomGarden` ｜ 审计工具族 ｜ 工具产品 `ai-capsule / onefact / seam-audit`"
+  },
+  {
+   "from": "drug-line",
+   "to": "ria-lint",
+   "kind": "ref",
+   "mentions": 8,
+   "sample": "env/requirements-dev.txt        测试与审计依赖（含 ria-lint==0.6.0）"
+  },
+  {
+   "from": "sylva-proven-corpus",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 8,
+   "sample": "> **🔒 本仓已归档（只读）** · `Lean` · 最后推送 2026-12-02 · 1 次提交 · **地基线 · TOE-SYLVA**"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 8,
+   "sample": "| 从哪里进入 | 读方法论看 `TOE-SYLVA` + `evidence-schema`；读工程看 `bloombloomgarden`；读可复用工具看 `ai-capsule` / `onefact` / `se"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "seam-audit",
+   "kind": "ref",
+   "mentions": 8,
+   "sample": "地基线 `TOE-SYLVA → PFE / FLORA` ｜ 工程线 `BloomBloomGarden` ｜ 审计工具族 ｜ 工具产品 `ai-capsule / onefact / seam-audit`"
+  },
+  {
+   "from": "drug-line",
+   "to": "conformance-kit",
+   "kind": "ref",
+   "mentions": 7,
+   "sample": "| `compliance/receipts/*.receipt.json` | `python src/gxp_card.py receipt`（conformance-kit） |"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "FLORA",
+   "kind": "ref",
+   "mentions": 7,
+   "sample": "地基线 `TOE-SYLVA → PFE / FLORA` ｜ 工程线 `BloomBloomGarden` ｜ 审计工具族 ｜ 工具产品 `ai-capsule / onefact / seam-audit`"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "PFE",
+   "kind": "ref",
+   "mentions": 7,
+   "sample": "地基线 `TOE-SYLVA → PFE / FLORA` ｜ 工程线 `BloomBloomGarden` ｜ 审计工具族 ｜ 工具产品 `ai-capsule / onefact / seam-audit`"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 7,
+   "sample": "└─ 治理层: garden-registry / garden-index / evidence-schema / garden-crosswalk"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "onefact",
+   "kind": "ref",
+   "mentions": 7,
+   "sample": "地基线 `TOE-SYLVA → PFE / FLORA` ｜ 工程线 `BloomBloomGarden` ｜ 审计工具族 ｜ 工具产品 `ai-capsule / onefact / seam-audit`"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "research-os",
+   "kind": "ref",
+   "mentions": 7,
+   "sample": "### research-os 方法与执行线（23）"
+  },
+  {
+   "from": "ctdna-modeling",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 6,
+   "sample": "`yimeng2026/evidence-schema` 五级量表："
+  },
+  {
+   "from": "onefact",
+   "to": "ai-capsule",
+   "kind": "ref",
+   "mentions": 6,
+   "sample": "| `snapshot` | 编译并封成 Capsule 胶囊（复用 ai-capsule 内核） |"
+  },
+  {
+   "from": "FLORA",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 5,
+   "sample": "> **🔒 本仓已归档（只读）** · `Python` · 最后推送 2026-12-03 · 20 次提交 · **地基线 · TOE-SYLVA**"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 5,
+   "sample": "# Capsule — AI 产物复现胶囊"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 5,
+   "sample": "本仓库把散落在 `garden-ecosystem`、`frontier-breakthrough`、`observer-method-gardener`、`garden-widgets`、`PFE`、`bloomblo"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "bloombloomgarden",
+   "kind": "ref",
+   "mentions": 5,
+   "sample": "本仓库把散落在 `garden-ecosystem`、`frontier-breakthrough`、`observer-method-gardener`、`garden-widgets`、`PFE`、`bloomblo"
+  },
+  {
+   "from": "sylva-cnf-theory",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 5,
+   "sample": "> **🔒 本仓已归档（只读）** · `Markdown` · 最后推送 2026-12-02 · 1 次提交 · **地基线 · TOE-SYLVA**"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "urban-rural-cluster-sim",
+   "kind": "ref",
+   "mentions": 5,
+   "sample": "· seam-audit（分块接缝审计）· urban-rural-cluster-sim"
+  },
+  {
+   "from": "FLORA",
+   "to": "bloombloomgarden",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "│   ├── tools-bio.ts          # bloombloomgarden ToolName 扩展 + garden_catalog 契约"
+  },
+  {
+   "from": "axiom-debt-dashboard",
+   "to": "research-os",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "# axiom-debt-dashboard — 公理债务仪表盘（research-os S9 · 编号 19）"
+  },
+  {
+   "from": "bioir-spec",
+   "to": "seam-audit",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "理由是：那份原型没有对真实 `seam-audit` / `score-universal-ir` 做互校，测试覆盖近乎为零。"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "garden-ecosystem",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "本仓库把散落在 `garden-ecosystem`、`frontier-breakthrough`、`observer-method-gardener`、`garden-widgets`、`PFE`、`bloomblo"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "ria-lint",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "pip install \"ria-lint==0.5.0\""
+  },
+  {
+   "from": "genome-evolution-platform",
+   "to": "ctdna-modeling",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "本工程在现有 `ctdna-modeling` 癌症分支之外建立跨物种研究内核。目标不是声称“下载了全世界所有基因”，而是建立可扩展、来源可追溯、证据分级、可验证的生命遗传信息注册和演化事件研究体系。"
+  },
+  {
+   "from": "proof-kernel-m0",
+   "to": "CDSI",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "| T2 | 同一复形：真 `b₁=0` 而 CDSI 的 `cycle rank = E−V+comp = 3`，`0 ≠ 3` | **通过（反例成立）** | **空** |"
+  },
+  {
+   "from": "ria-lint",
+   "to": "materials-ria-audit",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "Callers (materials-ria-audit, evidence-schema) inject their own graph provenance so the receipt"
+  },
+  {
+   "from": "sylva-papers",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "> **🔒 本仓已归档（只读）** · `Markdown` · 最后推送 2026-12-02 · 1 次提交 · **地基线 · TOE-SYLVA**"
+  },
+  {
+   "from": "toe-verification",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "> **🔒 本仓已归档（只读）** · `Python` · 最后推送 2026-12-02 · 2 次提交 · **地基线 · TOE-SYLVA**"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "njmu-literature",
+   "kind": "ref",
+   "mentions": 4,
+   "sample": "## 文献研究：njmu-literature"
+  },
+  {
+   "from": "TOE-SYLVA",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# TOE-SYLVA：可审查的数学物理与形式化研究工程"
+  },
+  {
+   "from": "TOE-SYLVA",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# TOE-SYLVA：可审查的数学物理与形式化研究工程"
+  },
+  {
+   "from": "bloom-scores",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "对应关系清单：score-universal-ir `corpus/bloom_scores_manifest.json`。"
+  },
+  {
+   "from": "bloombloomgarden",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# 千界花园 · Kimi 专用无界面研究工程"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "PFE",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "本仓库把散落在 `garden-ecosystem`、`frontier-breakthrough`、`observer-method-gardener`、`garden-widgets`、`PFE`、`bloomblo"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "frontier-breakthrough",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "本仓库把散落在 `garden-ecosystem`、`frontier-breakthrough`、`observer-method-gardener`、`garden-widgets`、`PFE`、`bloomblo"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# evidence-schema"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "garden-widgets",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "本仓库把散落在 `garden-ecosystem`、`frontier-breakthrough`、`observer-method-gardener`、`garden-widgets`、`PFE`、`bloomblo"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "materials-ria-audit",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "可复现回执：`python3 tools/model_claims_check.py receipt <claim.json>` 输出带 `core_sha256` 的回执（含本仓图谱镜像 + bundled crite"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "observer-method-gardener",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "本仓库把散落在 `garden-ecosystem`、`frontier-breakthrough`、`observer-method-gardener`、`garden-widgets`、`PFE`、`bloomblo"
+  },
+  {
+   "from": "fyp109-map",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# fyp109-map · 「十五五」规划 109 项重大工程战略地图"
+  },
+  {
+   "from": "garden-audit-live",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# N3 公开文献主张审计试点 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-cases",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# M2 自我纠错教学案例库 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-evidence-chain",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "| 一句话定位 | 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11） |"
+  },
+  {
+   "from": "garden-imaging-audit",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "- `python3 tools/s1_retrieval.py` 会真实访问 NCBI eutils 并返回计数（本机跑通），但输出写入硬编码 Windows 路径 `D:\\Synthesis\\garden-index"
+  },
+  {
+   "from": "garden-meta-audit",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# K4 元审计调度器（审计其自我审计） · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-registry",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# garden-registry · 千界花园运营层"
+  },
+  {
+   "from": "garden-self-audit",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "| 一句话定位 | 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11） |"
+  },
+  {
+   "from": "garden-simulator",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# garden-simulator · 工程相互作用模拟器"
+  },
+  {
+   "from": "garden-survey",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "# G5 前沿与开源复用调研 · 千界花园"
+  },
+  {
+   "from": "heng",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "设计权威文本：`YIMENGLAOSHI/evidence-schema` → **docs/45-heng-language-v0.1.md**（含评审注记）。"
+  },
+  {
+   "from": "materials-ria-audit",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "用**确定性、可复算、零依赖**的判据，审计材料科学里的公开主张与 GitHub 仓库——把 TOE-SYLVA 形式化审计中提炼的\"替身对象 / 前提偷渡\"教训，外推到材料榜单与超导主张。隶属 RIA（Research"
+  },
+  {
+   "from": "materials-ria-audit",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "用**确定性、可复算、零依赖**的判据，审计材料科学里的公开主张与 GitHub 仓库——把 TOE-SYLVA 形式化审计中提炼的\"替身对象 / 前提偷渡\"教训，外推到材料榜单与超导主张。隶属 RIA（Research"
+  },
+  {
+   "from": "petro-index",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "- `gen_index.py`：确定性生成 `INDEX.md`（仿 garden-index）"
+  },
+  {
+   "from": "petro-registry",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "P 系运营层：16 仓状态机 + 可开工判定，复用 garden-registry 列口径。"
+  },
+  {
+   "from": "research-os",
+   "to": "flow-topological-storage",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "- 下游：`flow-topological-storage`（第一个项目）；S9 涌现三仓（2026-12-23）："
+  },
+  {
+   "from": "ria-instruments",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "| `toe_sylva_markers.py` | 从指定 commit 的 tarball 计算 22,453 个 .lean 的 marker（词级/代码区），产出 reports/toe-sylva-marker"
+  },
+  {
+   "from": "ria-instruments",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "`evidence-schema` 里发布的每个数字（`reports/*.json`、`docs/3x-*.md`、`registry/*.json`）都应能在本仓"
+  },
+  {
+   "from": "scholar-ip-kit",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "python3 tools/dossier_check.py dossiers/TOE-SYLVA/dossier.yaml"
+  },
+  {
+   "from": "seam-audit",
+   "to": "ai-capsule",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "> **📌 仓库状态** · 🟢 活跃 · `Python` · 核心零依赖（封囊可选 ai-capsule）· 独立工具产品"
+  },
+  {
+   "from": "sylva-compile-baseline",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "| 全语料 `sorry` | 词级 **5,749** / 代码区 **571**；`admit` 223 / **200** | 而 CI 报 0（口径不同）；**旧值 41,947 已撤回**（含依赖树），见 ev"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "ai-revit-refactored",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "├─ 生态适配: garden-openbim-adapter / ai-revit-refactored"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "ctdna-modeling",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "flora-vcell-audit",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "sylva-ctia / sylva-sfra / sylva-vea / sylva-sva / flora-vcell-audit / ria-instruments"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "frontier-breakthrough",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ garden-imaging-audit / materials-ria-audit / frontier-breakthrough"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-crosswalk",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ 治理层: garden-registry / garden-index / evidence-schema / garden-crosswalk"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-ecosystem",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "BloomBloomGarden【枢纽】── garden-ecosystem / garden-widgets / observer-method-gardener"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-imaging-audit",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ garden-imaging-audit / materials-ria-audit / frontier-breakthrough"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ 治理层: garden-registry / garden-index / evidence-schema / garden-crosswalk"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-openbim-adapter",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "├─ 生态适配: garden-openbim-adapter / ai-revit-refactored"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-widgets",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "BloomBloomGarden【枢纽】── garden-ecosystem / garden-widgets / observer-method-gardener"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "heng",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "hoptether",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "materials-ria-audit",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ garden-imaging-audit / materials-ria-audit / frontier-breakthrough"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "node-chwirut-holdout",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "SID 金标准节点：node-chwirut-holdout / node-fatigue-surrogate"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "node-fatigue-surrogate",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "SID 金标准节点：node-chwirut-holdout / node-fatigue-surrogate"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "observer-method-gardener",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "BloomBloomGarden【枢纽】── garden-ecosystem / garden-widgets / observer-method-gardener"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "ria-instruments",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "sylva-ctia / sylva-sfra / sylva-vea / sylva-sva / flora-vcell-audit / ria-instruments"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "scale-origination-killtest",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "TOE-SYLVA ── SID 内核 ──> PFE / FLORA / sylva-compile-baseline / scale-origination-killtest"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "ai-capsule（复现胶囊）· onefact（契约单一事实源）· score-universal-ir（乐谱 IR）"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "sylva-cnf-theory",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ 拆分冷存: toe-verification / sylva-papers / sylva-cnf-theory / sylva-proven-corpus"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "sylva-compile-baseline",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "TOE-SYLVA ── SID 内核 ──> PFE / FLORA / sylva-compile-baseline / scale-origination-killtest"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "sylva-ctia",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "sylva-ctia / sylva-sfra / sylva-vea / sylva-sva / flora-vcell-audit / ria-instruments"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "sylva-papers",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ 拆分冷存: toe-verification / sylva-papers / sylva-cnf-theory / sylva-proven-corpus"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "sylva-proven-corpus",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ 拆分冷存: toe-verification / sylva-papers / sylva-cnf-theory / sylva-proven-corpus"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "sylva-sfra",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "sylva-ctia / sylva-sfra / sylva-vea / sylva-sva / flora-vcell-audit / ria-instruments"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "sylva-sva",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "sylva-ctia / sylva-sfra / sylva-vea / sylva-sva / flora-vcell-audit / ria-instruments"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "sylva-vea",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "sylva-ctia / sylva-sfra / sylva-vea / sylva-sva / flora-vcell-audit / ria-instruments"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "toe-verification",
+   "kind": "ref",
+   "mentions": 3,
+   "sample": "└─ 拆分冷存: toe-verification / sylva-papers / sylva-cnf-theory / sylva-proven-corpus"
+  },
+  {
+   "from": "FLORA",
+   "to": "garden-ecosystem",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# FLORA"
+  },
+  {
+   "from": "FLORA",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# FLORA"
+  },
+  {
+   "from": "PFE",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# PFE — Precision Fitting Engineering"
+  },
+  {
+   "from": "TOE-SYLVA",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# TOE-SYLVA：可审查的数学物理与形式化研究工程"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "PFE",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# Capsule — AI 产物复现胶囊"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "garden-benchmark",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# Capsule — AI 产物复现胶囊"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# Capsule — AI 产物复现胶囊"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "onefact",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "- [ ] OneFact：API 规格 → SDK + 测试 + changelog 同源编译，复用同一内核。"
+  },
+  {
+   "from": "ai-compute-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 国产 AI 算力「同口径基准」审计 v1.0"
+  },
+  {
+   "from": "ai-lean-math",
+   "to": "CDSI",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "2. 把 TOE-SYLVA ↔ CDSI 接口构造中缺失的字段写成可证伪猜想，并对照上述盘点判断是否已有人做到。"
+  },
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "CDSI",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "| [`docs/06-接口解构v2回流.md`](docs/06-接口解构v2回流.md) | CDSI 六元组、BP/killtest 残余、7/7 自测与 `core_sha256` CI 门禁 |"
+  },
+  {
+   "from": "bioir-spec",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "理由是：那份原型没有对真实 `seam-audit` / `score-universal-ir` 做互校，测试覆盖近乎为零。"
+  },
+  {
+   "from": "bloom-scores",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# Bloom Scores —— 十四套件乐谱工程源 · 千界花园"
+  },
+  {
+   "from": "bloombloomgarden",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 千界花园 · Kimi 专用无界面研究工程"
+  },
+  {
+   "from": "claim-proof-graph",
+   "to": "research-os",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# claim-proof-graph — 主张—证明双向可追图谱（research-os S9 · 编号 20）"
+  },
+  {
+   "from": "delivery-os",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "## 证据等级（沿用 evidence-schema 五级量表）"
+  },
+  {
+   "from": "delivery-os",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "本仓尚未登记进 garden-registry（待办，未验证）。"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "heng",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# evidence-schema"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "proof-kernel-m0",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# evidence-schema"
+  },
+  {
+   "from": "flora-vcell-audit",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# VCIA - Virtual-Cell Integrity Audit (FLORA upgrade arm)"
+  },
+  {
+   "from": "frontier-breakthrough",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# Frontier Breakthrough · 前沿共生计划"
+  },
+  {
+   "from": "fyp109-map",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "- **证据等级上限 `executed`**：核验回执是自算产物、无外部 attestation，按 `evidence-schema` 不变量 4 不得标 `machine_checked`。"
+  },
+  {
+   "from": "fyp109-map",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# fyp109-map · 「十五五」规划 109 项重大工程战略地图"
+  },
+  {
+   "from": "garden-adapter-core",
+   "to": "garden-freecad-adapter",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "**缺口已闭合（2026-12-22 v0.2.0）**：`garden-freecad-adapter/tools/server_stdio.py` 已对齐 2026-07-28——`server/discover`、"
+  },
+  {
+   "from": "garden-adapter-core",
+   "to": "garden-openbim-adapter",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "智能制造（首选楔子，本仓 bench 即其最小验证）· AEC 预制（garden-openbim-adapter）· 具身智能/孪生（同一 IR 双出 URDF/USD，P2）· 高合规行业（capsule 即审计包雏"
+  },
+  {
+   "from": "garden-archive-decision",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# H11 冷归档介质成本-可靠性决策模型 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-baserate",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# J4 基率平原检查器（SID-F8 机械化） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-benchmark",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# H2 忆阻器仿真-实测对齐公开基准集 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-cea",
+   "to": "garden-forecast-null",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "- 所有产率/成本/周期数字为**文献外推与工程估算**，未实测；引用前须按 garden-forecast-null 协议过零模型。"
+  },
+  {
+   "from": "garden-cea",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# CEA 受控环境连续流生物制造迁移研究 —— 千界花园"
+  },
+  {
+   "from": "garden-claimcheck",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# I2 引文-主张完整性核对器 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-contamination",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# K2 LLM 评测污染检查器 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-demo",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# garden-demo · 端到端演示"
+  },
+  {
+   "from": "garden-device-briefs",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# P1–P6 器件技术交底书（公开模板） —— 千界花园"
+  },
+  {
+   "from": "garden-ecosystem",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# Garden Ecosystem · 千界花园生态适配层"
+  },
+  {
+   "from": "garden-enclosure",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# G1 复合封装便携存储样机 · 千界花园"
+  },
+  {
+   "from": "garden-entropy-protocol",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# H1 忆阻器熵源/PUF 评估协议与判据（外协执行） · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-evidence-chain",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# garden-evidence-chain"
+  },
+  {
+   "from": "garden-fcf",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# J5 可证伪声明格式（FCF）· 统一 schema · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-feasibility",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# N1 24 条线可行性评分矩阵 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-feasibility",
+   "to": "research-os",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "| 方法与流程线 | `scouting/cases/`（18 起，research-os 流水线孵化） |"
+  },
+  {
+   "from": "garden-forecast-null",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# J2 预测类主张零模型协议 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-gatekeeper",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# H10 代理模型五维验收自动化器 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-leakcheck",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# J3 数据泄露检查器 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-matfalsify",
+   "to": "FLORA",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# I1 材料假设证伪流水线（FLORA 模式的材料推广） · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-matfalsify",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# I1 材料假设证伪流水线（FLORA 模式的材料推广） · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-medfalsify",
+   "to": "FLORA",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# J1 医学主张证伪协议（FLORA 模式的医学推广） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-medfalsify",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# J1 医学主张证伪协议（FLORA 模式的医学推广） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-memristor",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# G3 氧化物忆阻器模拟突触 · 千界花园"
+  },
+  {
+   "from": "garden-null-registry",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# H9 负结果与零模型公开登记库 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-nv-char",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# G4 NV 量子辅助表征（服务线） · 千界花园"
+  },
+  {
+   "from": "garden-openbim-adapter",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# BIM-IR 一核多后端适配器 —— 千界花园"
+  },
+  {
+   "from": "garden-opt-baseline",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# K1 优化/RL 主张的预算对齐对照协议 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-pipeline",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# M1 单命令证据流水线 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-qsafe-edge",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# I3 量子安全边缘部署决策模型 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-registry",
+   "to": "garden-evidence-chain",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "- `evidence/anchors.json`：DOI/commit/PR/audit 锚点（原 garden-evidence-chain）"
+  },
+  {
+   "from": "garden-registry",
+   "to": "garden-self-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "- `docs/自我审计报告.md`：dogfooding 判定的主张清单（原 garden-self-audit）"
+  },
+  {
+   "from": "garden-self-audit",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# garden-self-audit"
+  },
+  {
+   "from": "garden-sim2real",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# K3 仿真器保真度与 sim-to-real 差距量化协议 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-simulator",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# garden-simulator · 工程相互作用模拟器"
+  },
+  {
+   "from": "garden-sindy-null",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# I6 符号回归（SINDy）的代理数据零模型对照协议 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-stage-gate",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# G0 阶段门与数据纪律平台 · 千界花园"
+  },
+  {
+   "from": "garden-vo2",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# G2 VO₂ 动态开关（动态平衡材料） · 千界花园"
+  },
+  {
+   "from": "garden-widgets",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 花园组件库"
+  },
+  {
+   "from": "garden-xai-falsify",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# M3 可解释 AI 忠实性证伪协议 · 千界花园（M 系）"
+  },
+  {
+   "from": "hoptether",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# HopTether 跳跃-系留耦合验证"
+  },
+  {
+   "from": "humanoid-joint-bench",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 人形关节与灵巧手基准（口径审计 + 评测套件）v1.0"
+  },
+  {
+   "from": "medimaging-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 能谱 CT 原子序数分离基准（医学影像审计）v1.0"
+  },
+  {
+   "from": "node-chwirut-holdout",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# node-chwirut-holdout — 生态第一个「真数据」金标准节点"
+  },
+  {
+   "from": "node-fatigue-surrogate",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "4. 追加 `registry` 条目（见下），并入 evidence-schema 脊柱。"
+  },
+  {
+   "from": "node-fatigue-surrogate",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# node-fatigue-surrogate — L2 金标准节点 #1"
+  },
+  {
+   "from": "observer-method-gardener",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# Observer Method Gardener"
+  },
+  {
+   "from": "petro-index",
+   "to": "petro-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "P 系全线索目录，从 petro-registry/repos.csv 自动生成。"
+  },
+  {
+   "from": "petro-registry",
+   "to": "petro-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "- active：petro-templates / petro-registry / petro-crosswalk / petro-index（tier-0，4 仓）"
+  },
+  {
+   "from": "proof-kernel-m0",
+   "to": "ai-lean-math",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# proof-kernel-m0"
+  },
+  {
+   "from": "research-os",
+   "to": "axiom-debt-dashboard",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# research-os · 科研 + 产品流水线"
+  },
+  {
+   "from": "research-os",
+   "to": "claim-proof-graph",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# research-os · 科研 + 产品流水线"
+  },
+  {
+   "from": "research-os",
+   "to": "degeneracy-phase-study",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# research-os · 科研 + 产品流水线"
+  },
+  {
+   "from": "research-os",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "账号里已经有成熟的单点纪律：`garden-stage-gate` 管预注册与阶段门，`garden-feasibility/scouting` 管尽调与三门，`scholar-ip-kit` 管前置检索，`eviden"
+  },
+  {
+   "from": "research-os",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "账号里已经有成熟的单点纪律：`garden-stage-gate` 管预注册与阶段门，`garden-feasibility/scouting` 管尽调与三门，`scholar-ip-kit` 管前置检索，`eviden"
+  },
+  {
+   "from": "research-os",
+   "to": "scholar-ip-kit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "账号里已经有成熟的单点纪律：`garden-stage-gate` 管预注册与阶段门，`garden-feasibility/scouting` 管尽调与三门，`scholar-ip-kit` 管前置检索，`eviden"
+  },
+  {
+   "from": "ria-instruments",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# ria-instruments"
+  },
+  {
+   "from": "scale-origination-killtest",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 14 次提交 · **地基线 · TOE-SYLVA**"
+  },
+  {
+   "from": "scale-origination-killtest",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# scale-origination-killtest"
+  },
+  {
+   "from": "scholar-ip-kit",
+   "to": "drug-line",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "| [drug-line](dossiers/drug-line/DOSSIER.md) | `tool_archive` | 「度量衡 + 账本」目前是 3 个 ADMET 数据集的可复算基线，够做资料仓；升级为 be"
+  },
+  {
+   "from": "scholar-ip-kit",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "| [score-universal-ir](dossiers/score-universal-ir/DOSSIER.md) | `paper` | 规则即数据的跨记谱法无损 IR + 原生确定性 MIDI + 复现胶囊"
+  },
+  {
+   "from": "semi-equip-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 半导体设备主张可复现性审计 v1.0"
+  },
+  {
+   "from": "solid-state-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 固态电池「量产承诺分级」审计 v1.0"
+  },
+  {
+   "from": "sylva-cnf-theory",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# sylva-cnf-theory"
+  },
+  {
+   "from": "sylva-compile-baseline",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# sylva-compile-baseline"
+  },
+  {
+   "from": "sylva-ctia",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "- 详见根目录 `MCIA-INTEGRATION.md`。registry 脊柱在 `yimeng2026/evidence-schema` main。"
+  },
+  {
+   "from": "sylva-ctia",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# CTIA — Clinical Trial Integrity Audit（临床试验智能审计平台）"
+  },
+  {
+   "from": "sylva-papers",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# sylva-papers"
+  },
+  {
+   "from": "sylva-proven-corpus",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# sylva-proven-corpus"
+  },
+  {
+   "from": "sylva-sfra",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# SFRA — Statistical Forensics Reliability Audit（统计法证可靠性审计）"
+  },
+  {
+   "from": "sylva-sva",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# SVA — Splicing Variant Audit（剪接变异效应审计）"
+  },
+  {
+   "from": "sylva-vea",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# VEA — Variant Effect Audit（变异效应审计）"
+  },
+  {
+   "from": "toe-verification",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# toe-verification"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "见 [`TRAINING_CALIBRATION_REPORT.md`](TRAINING_CALIBRATION_REPORT.md)：用世界银行 265 国 × 1990–2022（≈43k 观测）对模型做经验标定，"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 城乡发展模式层级组合与城市群动态仿真工程 (`urban_rural_cluster_sim`)"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "# 城乡发展模式层级组合与城市群动态仿真工程 (`urban_rural_cluster_sim`)"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "CDSI",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "ai-compute-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "ai-lean-math",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "axiom-debt-dashboard",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "bloom-scores",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "cave-slam-bench",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "cavegs-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "caveofdr-sim",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "cavewire",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "claim-proof-graph",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "conformance-kit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "degeneracy-phase-study",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "delivery-os",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "drug-line",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "eda-coverage-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "evtol-cost-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "flow-topological-storage",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "fyp109-map",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-adapter-core",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-archive-decision",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-audit-live",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-baserate",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-benchmark",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-cases",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-cea",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-claimcheck",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-contamination",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-demo",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-device-briefs",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-enclosure",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-entropy-protocol",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-evidence-chain",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-forecast-null",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-freecad-adapter",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-gatekeeper",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-leakcheck",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-matfalsify",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-medfalsify",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-memristor",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-meta-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-nv-char",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-opendata-test",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-opt-baseline",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-pipeline",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-qsafe-edge",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-self-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-sim2real",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-simulator",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-sindy-null",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-stage-gate",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-survey",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-templates",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-vo2",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "garden-xai-falsify",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "genome-evolution-platform",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "hop-damping-sweep",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "hopto-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "humanoid-joint-bench",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "hydrogen-lcoh",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "leo-constellation-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "medimaging-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "minilidar-supply-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "other-med-literature",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-bio-platform",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-co2-utilization",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-crosswalk",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-dac-cu",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-geothermal",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-green-h2-nh3",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-index",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-lignin-aromatics",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-mda",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-mes-photosynthesis",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-metal-fuel",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-plastic-recycling",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-ptx-modeling",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-registry",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-saf",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "petro-templates",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "product-forge",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "proof-kernel-m0",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "ria-lint",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "scholar-ip-kit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "semi-equip-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "solid-state-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "surgical-robot-audit",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "<div align=\"center\">"
+  },
+  {
+   "from": "yimeng2026",
+   "to": "yimeng2026.github.io",
+   "kind": "ref",
+   "mentions": 2,
+   "sample": "| GitHub Pages 跳转站 | **https://yimeng2026.github.io** | 🟢 跳转 | 重定向到 `urban-rural-cluster-sim` |"
+  },
+  {
+   "from": "FLORA",
+   "to": "PFE",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# FLORA"
+  },
+  {
+   "from": "FLORA",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# FLORA"
+  },
+  {
+   "from": "FLORA",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# FLORA"
+  },
+  {
+   "from": "PFE",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# PFE — Precision Fitting Engineering"
+  },
+  {
+   "from": "PFE",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# PFE — Precision Fitting Engineering"
+  },
+  {
+   "from": "PFE",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# PFE — Precision Fitting Engineering"
+  },
+  {
+   "from": "TOE-SYLVA",
+   "to": "PFE",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# TOE-SYLVA：可审查的数学物理与形式化研究工程"
+  },
+  {
+   "from": "TOE-SYLVA",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# TOE-SYLVA：可审查的数学物理与形式化研究工程"
+  },
+  {
+   "from": "TOE-SYLVA",
+   "to": "ria-instruments",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# TOE-SYLVA：可审查的数学物理与形式化研究工程"
+  },
+  {
+   "from": "TOE-SYLVA",
+   "to": "sylva-compile-baseline",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# TOE-SYLVA：可审查的数学物理与形式化研究工程"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "garden-crosswalk",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Capsule — AI 产物复现胶囊"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "garden-demo",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Capsule — AI 产物复现胶囊"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "garden-templates",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Capsule — AI 产物复现胶囊"
+  },
+  {
+   "from": "ai-capsule",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "从 `score-universal-ir`（55 声部交响乐自动生成与出版）里抽象出来。"
+  },
+  {
+   "from": "ai-lean-math",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "2. 把 TOE-SYLVA ↔ CDSI 接口构造中缺失的字段写成可证伪猜想，并对照上述盘点判断是否已有人做到。"
+  },
+  {
+   "from": "ai-lean-math",
+   "to": "proof-kernel-m0",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- 2026-12-21 更新：本机已装 Lean 4.37.1，并产出首个经本机编译的判定回路 `YIMENGLAOSHI/proof-kernel-m0`（见 `docs/m0_formal_verification"
+  },
+  {
+   "from": "ai-revit-refactored",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# AI Revit Full Solution (v2 — Blender-Free Refactored Edition)"
+  },
+  {
+   "from": "ai-revit-refactored",
+   "to": "garden-openbim-adapter",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# AI Revit Full Solution (v2 — Blender-Free Refactored Edition)"
+  },
+  {
+   "from": "ai-revit-refactored",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# AI Revit Full Solution (v2 — Blender-Free Refactored Edition)"
+  },
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "conformance-kit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- **元方法来源**：`CDSI`、`evidence-schema`、`scale-origination-killtest`、`seam-audit`、`research-os`、`garden-cases`、`g"
+  },
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- **元方法来源**：`CDSI`、`evidence-schema`、`scale-origination-killtest`、`seam-audit`、`research-os`、`garden-cases`、`g"
+  },
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "garden-cases",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- **元方法来源**：`CDSI`、`evidence-schema`、`scale-origination-killtest`、`seam-audit`、`research-os`、`garden-cases`、`g"
+  },
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "garden-crosswalk",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- **元方法来源**：`CDSI`、`evidence-schema`、`scale-origination-killtest`、`seam-audit`、`research-os`、`garden-cases`、`g"
+  },
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "research-os",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- **元方法来源**：`CDSI`、`evidence-schema`、`scale-origination-killtest`、`seam-audit`、`research-os`、`garden-cases`、`g"
+  },
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "scale-origination-killtest",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- **元方法来源**：`CDSI`、`evidence-schema`、`scale-origination-killtest`、`seam-audit`、`research-os`、`garden-cases`、`g"
+  },
+  {
+   "from": "atg-interface-deconstruction",
+   "to": "seam-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- **元方法来源**：`CDSI`、`evidence-schema`、`scale-origination-killtest`、`seam-audit`、`research-os`、`garden-cases`、`g"
+  },
+  {
+   "from": "axiom-debt-dashboard",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "> 上游：TOE-SYLVA `DEVELOPMENT_DIRECTIONS.md` §1.4 / §2.1（公理审计与分层）"
+  },
+  {
+   "from": "bioir-spec",
+   "to": "heng",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "核验时机：`score-universal-ir@0f0879b`（分支 `feat/chao-sheng`）、"
+  },
+  {
+   "from": "bloom-scores",
+   "to": "bloombloomgarden",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Bloom Scores —— 十四套件乐谱工程源 · 千界花园"
+  },
+  {
+   "from": "bloom-scores",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Bloom Scores —— 十四套件乐谱工程源 · 千界花园"
+  },
+  {
+   "from": "bloombloomgarden",
+   "to": "bloom-scores",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 千界花园 · Kimi 专用无界面研究工程"
+  },
+  {
+   "from": "bloombloomgarden",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 千界花园 · Kimi 专用无界面研究工程"
+  },
+  {
+   "from": "bloombloomgarden",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 千界花园 · Kimi 专用无界面研究工程"
+  },
+  {
+   "from": "bloombloomgarden",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 千界花园 · Kimi 专用无界面研究工程"
+  },
+  {
+   "from": "cavegs-audit",
+   "to": "ai-compute-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "本审计器 → 台账。任何一环缺数据 = E0 不入榜，与 ai-compute-audit 同口径。"
+  },
+  {
+   "from": "caveofdr-sim",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# caveofdr-sim — OFDR 形状传感全链仿真（garden-feasibility 02 号执行线）"
+  },
+  {
+   "from": "claim-proof-graph",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "> 上游：TOE-SYLVA `DEVELOPMENT_DIRECTIONS.md` 候选 2「papers↔Lean 血缘图谱」与方向五「命题—意图对齐」"
+  },
+  {
+   "from": "conformance-kit",
+   "to": "ai-revit-refactored",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# conformance-kit"
+  },
+  {
+   "from": "conformance-kit",
+   "to": "drug-line",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# conformance-kit"
+  },
+  {
+   "from": "conformance-kit",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# conformance-kit"
+  },
+  {
+   "from": "conformance-kit",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# conformance-kit"
+  },
+  {
+   "from": "conformance-kit",
+   "to": "ria-lint",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# conformance-kit"
+  },
+  {
+   "from": "conformance-kit",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# conformance-kit"
+  },
+  {
+   "from": "ctdna-modeling",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "`yimeng2026/evidence-schema` 五级量表："
+  },
+  {
+   "from": "ctdna-modeling",
+   "to": "genome-evolution-platform",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# ctdna-modeling"
+  },
+  {
+   "from": "degeneracy-phase-study",
+   "to": "research-os",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# degeneracy-phase-study — 简并相变普适性研究（research-os S9 · 编号 21）"
+  },
+  {
+   "from": "delivery-os",
+   "to": "ai-revit-refactored",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# delivery-os"
+  },
+  {
+   "from": "delivery-os",
+   "to": "drug-line",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# delivery-os"
+  },
+  {
+   "from": "delivery-os",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# delivery-os"
+  },
+  {
+   "from": "delivery-os",
+   "to": "ria-lint",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# delivery-os"
+  },
+  {
+   "from": "delivery-os",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# delivery-os"
+  },
+  {
+   "from": "drug-line",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "4. **证据分级**：本仓暂用下表（后续与 `evidence-schema` 对齐）："
+  },
+  {
+   "from": "eda-coverage-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# eda-coverage-audit — 国产 EDA 覆盖率分级审计（garden-feasibility 17 号执行线）"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# evidence-schema"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# evidence-schema"
+  },
+  {
+   "from": "evidence-schema",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "**yimeng2026 生态 7 个业务仓证据格式的单一映射源。** 只放规范与校验器，不放业务代码。"
+  },
+  {
+   "from": "evtol-cost-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# evtol-cost-audit — eVTOL 统一 payload-range 与运营成本审计（garden-feasibility 14 号执行线）"
+  },
+  {
+   "from": "flora-vcell-audit",
+   "to": "FLORA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# VCIA - Virtual-Cell Integrity Audit (FLORA upgrade arm)"
+  },
+  {
+   "from": "flora-vcell-audit",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# VCIA - Virtual-Cell Integrity Audit (FLORA upgrade arm)"
+  },
+  {
+   "from": "flora-vcell-audit",
+   "to": "garden-audit-live",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# VCIA - Virtual-Cell Integrity Audit (FLORA upgrade arm)"
+  },
+  {
+   "from": "flora-vcell-audit",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# VCIA - Virtual-Cell Integrity Audit (FLORA upgrade arm)"
+  },
+  {
+   "from": "flora-vcell-audit",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# VCIA - Virtual-Cell Integrity Audit (FLORA upgrade arm)"
+  },
+  {
+   "from": "flow-topological-storage",
+   "to": "research-os",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "> `research-os` 流水线的第一个项目 · 编号 18 · 2026-12-22"
+  },
+  {
+   "from": "frontier-breakthrough",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Frontier Breakthrough · 前沿共生计划"
+  },
+  {
+   "from": "frontier-breakthrough",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Frontier Breakthrough · 前沿共生计划"
+  },
+  {
+   "from": "frontier-breakthrough",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Frontier Breakthrough · 前沿共生计划"
+  },
+  {
+   "from": "fyp109-map",
+   "to": "garden-pipeline",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# fyp109-map · 「十五五」规划 109 项重大工程战略地图"
+  },
+  {
+   "from": "fyp109-map",
+   "to": "ria-lint",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# fyp109-map · 「十五五」规划 109 项重大工程战略地图"
+  },
+  {
+   "from": "garden-adapter-core",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "*上游依赖：`garden-openbim-adapter`（IR 核+输入输出层+设备 dry-run 适配器）、`garden-freecad-adapter`（吸收 freecad-mcp）、`evidence-s"
+  },
+  {
+   "from": "garden-archive-decision",
+   "to": "garden-enclosure",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H11 冷归档介质成本-可靠性决策模型 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-archive-decision",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H11 冷归档介质成本-可靠性决策模型 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-audit-live",
+   "to": "garden-baserate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N3 公开文献主张审计试点 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-audit-live",
+   "to": "garden-benchmark",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N3 公开文献主张审计试点 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-audit-live",
+   "to": "garden-medfalsify",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N3 公开文献主张审计试点 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-audit-live",
+   "to": "garden-meta-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N3 公开文献主张审计试点 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-audit-live",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N3 公开文献主张审计试点 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-audit-live",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N3 公开文献主张审计试点 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-audit-live",
+   "to": "garden-stage-gate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N3 公开文献主张审计试点 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-baserate",
+   "to": "garden-forecast-null",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J4 基率平原检查器（SID-F8 机械化） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-baserate",
+   "to": "garden-medfalsify",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J4 基率平原检查器（SID-F8 机械化） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-baserate",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J4 基率平原检查器（SID-F8 机械化） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-benchmark",
+   "to": "garden-gatekeeper",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H2 忆阻器仿真-实测对齐公开基准集 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-benchmark",
+   "to": "garden-memristor",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H2 忆阻器仿真-实测对齐公开基准集 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-benchmark",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H2 忆阻器仿真-实测对齐公开基准集 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-cases",
+   "to": "garden-meta-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M2 自我纠错教学案例库 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-cases",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M2 自我纠错教学案例库 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-cea",
+   "to": "garden-claimcheck",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# CEA 受控环境连续流生物制造迁移研究 —— 千界花园"
+  },
+  {
+   "from": "garden-cea",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# CEA 受控环境连续流生物制造迁移研究 —— 千界花园"
+  },
+  {
+   "from": "garden-cea",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# CEA 受控环境连续流生物制造迁移研究 —— 千界花园"
+  },
+  {
+   "from": "garden-claimcheck",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I2 引文-主张完整性核对器 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-claimcheck",
+   "to": "garden-cea",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I2 引文-主张完整性核对器 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-claimcheck",
+   "to": "garden-device-briefs",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I2 引文-主张完整性核对器 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-claimcheck",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I2 引文-主张完整性核对器 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-claimcheck",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I2 引文-主张完整性核对器 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-contamination",
+   "to": "garden-benchmark",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K2 LLM 评测污染检查器 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-contamination",
+   "to": "garden-leakcheck",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K2 LLM 评测污染检查器 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-contamination",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K2 LLM 评测污染检查器 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-crosswalk",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- 失效模式映射：SID-F1/F2/F3/F6/F7/F8 在每条线的具体表现（含 TOE-SYLVA 260 公理、VEA 基率平原等真实案例）"
+  },
+  {
+   "from": "garden-crosswalk",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-crosswalk · 跨线映射表"
+  },
+  {
+   "from": "garden-crosswalk",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-crosswalk · 跨线映射表"
+  },
+  {
+   "from": "garden-demo",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-demo · 端到端演示"
+  },
+  {
+   "from": "garden-demo",
+   "to": "garden-stage-gate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-demo · 端到端演示"
+  },
+  {
+   "from": "garden-device-briefs",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- 判定/审计口径沿用 evidence-schema 五态。"
+  },
+  {
+   "from": "garden-device-briefs",
+   "to": "garden-claimcheck",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# P1–P6 器件技术交底书（公开模板） —— 千界花园"
+  },
+  {
+   "from": "garden-device-briefs",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# P1–P6 器件技术交底书（公开模板） —— 千界花园"
+  },
+  {
+   "from": "garden-device-briefs",
+   "to": "garden-templates",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# P1–P6 器件技术交底书（公开模板） —— 千界花园"
+  },
+  {
+   "from": "garden-ecosystem",
+   "to": "bloombloomgarden",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "独立于 `bloombloomgarden` 的 Python 标准库项目。把公开代码生态中有价值的可靠性、世界状态、科研证据和评测机制做成可验证的小接口，而不是再复制一套大型智能体框架。"
+  },
+  {
+   "from": "garden-ecosystem",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Garden Ecosystem · 千界花园生态适配层"
+  },
+  {
+   "from": "garden-ecosystem",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Garden Ecosystem · 千界花园生态适配层"
+  },
+  {
+   "from": "garden-ecosystem",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Garden Ecosystem · 千界花园生态适配层"
+  },
+  {
+   "from": "garden-enclosure",
+   "to": "garden-archive-decision",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G1 复合封装便携存储样机 · 千界花园"
+  },
+  {
+   "from": "garden-enclosure",
+   "to": "garden-forecast-null",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G1 复合封装便携存储样机 · 千界花园"
+  },
+  {
+   "from": "garden-enclosure",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G1 复合封装便携存储样机 · 千界花园"
+  },
+  {
+   "from": "garden-enclosure",
+   "to": "garden-stage-gate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G1 复合封装便携存储样机 · 千界花园"
+  },
+  {
+   "from": "garden-entropy-protocol",
+   "to": "garden-qsafe-edge",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H1 忆阻器熵源/PUF 评估协议与判据（外协执行） · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-entropy-protocol",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H1 忆阻器熵源/PUF 评估协议与判据（外协执行） · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-entropy-protocol",
+   "to": "garden-vo2",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H1 忆阻器熵源/PUF 评估协议与判据（外协执行） · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-evidence-chain",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "本项目以 [Apache License 2.0](LICENSE) 授权，版权行：`Copyright 2026 yimeng2026`。"
+  },
+  {
+   "from": "garden-fcf",
+   "to": "garden-gatekeeper",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J5 可证伪声明格式（FCF）· 统一 schema · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-fcf",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J5 可证伪声明格式（FCF）· 统一 schema · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-fcf",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J5 可证伪声明格式（FCF）· 统一 schema · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-fcf",
+   "to": "garden-stage-gate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J5 可证伪声明格式（FCF）· 统一 schema · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-feasibility",
+   "to": "bloom-scores",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N1 24 条线可行性评分矩阵 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-feasibility",
+   "to": "garden-cea",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N1 24 条线可行性评分矩阵 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-feasibility",
+   "to": "garden-device-briefs",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N1 24 条线可行性评分矩阵 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-feasibility",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N1 24 条线可行性评分矩阵 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-forecast-null",
+   "to": "garden-baserate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J2 预测类主张零模型协议 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-forecast-null",
+   "to": "garden-cea",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J2 预测类主张零模型协议 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-forecast-null",
+   "to": "garden-leakcheck",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J2 预测类主张零模型协议 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-forecast-null",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J2 预测类主张零模型协议 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-gatekeeper",
+   "to": "PFE",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "把 PFE 五维验收表（可复现性/正确性/收敛性/实用性/对比性）做成 **CI 可执行的检查器**：任何数字孪生、AI 势函数、热学代理没过闸，不得进入优化循环或作为专利实施例。"
+  },
+  {
+   "from": "garden-gatekeeper",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H10 代理模型五维验收自动化器 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-gatekeeper",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H10 代理模型五维验收自动化器 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-gatekeeper",
+   "to": "garden-vo2",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H10 代理模型五维验收自动化器 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-imaging-audit",
+   "to": "FLORA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J6 医学影像AI主张可证伪审计协议 —— 千界花园（J 系）"
+  },
+  {
+   "from": "garden-imaging-audit",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J6 医学影像AI主张可证伪审计协议 —— 千界花园（J 系）"
+  },
+  {
+   "from": "garden-imaging-audit",
+   "to": "garden-baserate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J6 医学影像AI主张可证伪审计协议 —— 千界花园（J 系）"
+  },
+  {
+   "from": "garden-imaging-audit",
+   "to": "garden-leakcheck",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J6 医学影像AI主张可证伪审计协议 —— 千界花园（J 系）"
+  },
+  {
+   "from": "garden-imaging-audit",
+   "to": "garden-medfalsify",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J6 医学影像AI主张可证伪审计协议 —— 千界花园（J 系）"
+  },
+  {
+   "from": "garden-imaging-audit",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J6 医学影像AI主张可证伪审计协议 —— 千界花园（J 系）"
+  },
+  {
+   "from": "garden-imaging-audit",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J6 医学影像AI主张可证伪审计协议 —— 千界花园（J 系）"
+  },
+  {
+   "from": "garden-index",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-index · 千界花园全花园目录（自动生成）"
+  },
+  {
+   "from": "garden-index",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "python3 tools/build_index.py --owner yimeng2026 --out ."
+  },
+  {
+   "from": "garden-leakcheck",
+   "to": "garden-forecast-null",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J3 数据泄露检查器 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-leakcheck",
+   "to": "garden-gatekeeper",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J3 数据泄露检查器 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-leakcheck",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J3 数据泄露检查器 · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-matfalsify",
+   "to": "garden-memristor",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I1 材料假设证伪流水线（FLORA 模式的材料推广） · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-matfalsify",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I1 材料假设证伪流水线（FLORA 模式的材料推广） · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-matfalsify",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I1 材料假设证伪流水线（FLORA 模式的材料推广） · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-medfalsify",
+   "to": "garden-baserate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J1 医学主张证伪协议（FLORA 模式的医学推广） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-medfalsify",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J1 医学主张证伪协议（FLORA 模式的医学推广） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-medfalsify",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# J1 医学主张证伪协议（FLORA 模式的医学推广） · 千界花园（J 系）"
+  },
+  {
+   "from": "garden-memristor",
+   "to": "garden-benchmark",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G3 氧化物忆阻器模拟突触 · 千界花园"
+  },
+  {
+   "from": "garden-memristor",
+   "to": "garden-nv-char",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G3 氧化物忆阻器模拟突触 · 千界花园"
+  },
+  {
+   "from": "garden-memristor",
+   "to": "garden-opt-baseline",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G3 氧化物忆阻器模拟突触 · 千界花园"
+  },
+  {
+   "from": "garden-memristor",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G3 氧化物忆阻器模拟突触 · 千界花园"
+  },
+  {
+   "from": "garden-meta-audit",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K4 元审计调度器（审计其自我审计） · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-meta-audit",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K4 元审计调度器（审计其自我审计） · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-meta-audit",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K4 元审计调度器（审计其自我审计） · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-null-registry",
+   "to": "FLORA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "把 FLORA 的「假设—匹配随机零模型—判 null 锁死」做成**跨领域公开登记系统**：注册假设、预注册零模型与判定规则、公开 null 结果——阴性结果与阳性同等可发现、可引用。"
+  },
+  {
+   "from": "garden-null-registry",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H9 负结果与零模型公开登记库 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-null-registry",
+   "to": "garden-matfalsify",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H9 负结果与零模型公开登记库 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-null-registry",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H9 负结果与零模型公开登记库 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-null-registry",
+   "to": "garden-sindy-null",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H9 负结果与零模型公开登记库 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-null-registry",
+   "to": "garden-stage-gate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# H9 负结果与零模型公开登记库 · 千界花园（H 系）"
+  },
+  {
+   "from": "garden-nv-char",
+   "to": "garden-memristor",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G4 NV 量子辅助表征（服务线） · 千界花园"
+  },
+  {
+   "from": "garden-nv-char",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G4 NV 量子辅助表征（服务线） · 千界花园"
+  },
+  {
+   "from": "garden-nv-char",
+   "to": "garden-vo2",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G4 NV 量子辅助表征（服务线） · 千界花园"
+  },
+  {
+   "from": "garden-openbim-adapter",
+   "to": "ai-revit-refactored",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# BIM-IR 一核多后端适配器 —— 千界花园"
+  },
+  {
+   "from": "garden-openbim-adapter",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# BIM-IR 一核多后端适配器 —— 千界花园"
+  },
+  {
+   "from": "garden-openbim-adapter",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# BIM-IR 一核多后端适配器 —— 千界花园"
+  },
+  {
+   "from": "garden-openbim-adapter",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# BIM-IR 一核多后端适配器 —— 千界花园"
+  },
+  {
+   "from": "garden-opendata-test",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N2 公开数据零模型实测 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-opendata-test",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# N2 公开数据零模型实测 · 千界花园（N 系）"
+  },
+  {
+   "from": "garden-opt-baseline",
+   "to": "garden-memristor",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K1 优化/RL 主张的预算对齐对照协议 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-opt-baseline",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K1 优化/RL 主张的预算对齐对照协议 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-opt-baseline",
+   "to": "garden-sim2real",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K1 优化/RL 主张的预算对齐对照协议 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-pipeline",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M1 单命令证据流水线 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-pipeline",
+   "to": "garden-gatekeeper",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M1 单命令证据流水线 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-pipeline",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M1 单命令证据流水线 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-pipeline",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M1 单命令证据流水线 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-qsafe-edge",
+   "to": "garden-archive-decision",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I3 量子安全边缘部署决策模型 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-qsafe-edge",
+   "to": "garden-entropy-protocol",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I3 量子安全边缘部署决策模型 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-qsafe-edge",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I3 量子安全边缘部署决策模型 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-registry",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "| TOE-SYLVA 旗舰 | 10.5281/zenodo.24777433 | 24777434 |"
+  },
+  {
+   "from": "garden-registry",
+   "to": "garden-meta-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-registry · 千界花园运营层"
+  },
+  {
+   "from": "garden-self-audit",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "本项目以 [Apache License 2.0](LICENSE) 授权，版权行：`Copyright 2026 yimeng2026`。"
+  },
+  {
+   "from": "garden-sim2real",
+   "to": "garden-gatekeeper",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K3 仿真器保真度与 sim-to-real 差距量化协议 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-sim2real",
+   "to": "garden-opt-baseline",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K3 仿真器保真度与 sim-to-real 差距量化协议 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-sim2real",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# K3 仿真器保真度与 sim-to-real 差距量化协议 · 千界花园（K 系）"
+  },
+  {
+   "from": "garden-simulator",
+   "to": "urban-rural-cluster-sim",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-simulator · 工程相互作用模拟器"
+  },
+  {
+   "from": "garden-sindy-null",
+   "to": "garden-leakcheck",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I6 符号回归（SINDy）的代理数据零模型对照协议 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-sindy-null",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I6 符号回归（SINDy）的代理数据零模型对照协议 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-sindy-null",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# I6 符号回归（SINDy）的代理数据零模型对照协议 · 千界花园（I 系）"
+  },
+  {
+   "from": "garden-stage-gate",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G0 阶段门与数据纪律平台 · 千界花园"
+  },
+  {
+   "from": "garden-stage-gate",
+   "to": "garden-gatekeeper",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G0 阶段门与数据纪律平台 · 千界花园"
+  },
+  {
+   "from": "garden-stage-gate",
+   "to": "garden-meta-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G0 阶段门与数据纪律平台 · 千界花园"
+  },
+  {
+   "from": "garden-stage-gate",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G0 阶段门与数据纪律平台 · 千界花园"
+  },
+  {
+   "from": "garden-stage-gate",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G0 阶段门与数据纪律平台 · 千界花园"
+  },
+  {
+   "from": "garden-survey",
+   "to": "garden-fcf",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G5 前沿与开源复用调研 · 千界花园"
+  },
+  {
+   "from": "garden-survey",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G5 前沿与开源复用调研 · 千界花园"
+  },
+  {
+   "from": "garden-templates",
+   "to": "garden-device-briefs",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-templates · 领域模板包"
+  },
+  {
+   "from": "garden-templates",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-templates · 领域模板包"
+  },
+  {
+   "from": "garden-templates",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# garden-templates · 领域模板包"
+  },
+  {
+   "from": "garden-vo2",
+   "to": "garden-matfalsify",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G2 VO₂ 动态开关（动态平衡材料） · 千界花园"
+  },
+  {
+   "from": "garden-vo2",
+   "to": "garden-memristor",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G2 VO₂ 动态开关（动态平衡材料） · 千界花园"
+  },
+  {
+   "from": "garden-vo2",
+   "to": "garden-nv-char",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G2 VO₂ 动态开关（动态平衡材料） · 千界花园"
+  },
+  {
+   "from": "garden-vo2",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# G2 VO₂ 动态开关（动态平衡材料） · 千界花园"
+  },
+  {
+   "from": "garden-widgets",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 花园组件库"
+  },
+  {
+   "from": "garden-widgets",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 花园组件库"
+  },
+  {
+   "from": "garden-widgets",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 花园组件库"
+  },
+  {
+   "from": "garden-xai-falsify",
+   "to": "garden-gatekeeper",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M3 可解释 AI 忠实性证伪协议 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-xai-falsify",
+   "to": "garden-memristor",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M3 可解释 AI 忠实性证伪协议 · 千界花园（M 系）"
+  },
+  {
+   "from": "garden-xai-falsify",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# M3 可解释 AI 忠实性证伪协议 · 千界花园（M 系）"
+  },
+  {
+   "from": "genome-evolution-platform",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Genome Evolution Platform（跨物种基因身份、演化事件与表型研究平台）"
+  },
+  {
+   "from": "hop-damping-sweep",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# hop-damping-sweep — 跳跃机器人 slack 可调减振扫参（garden-feasibility 07 号执行线）"
+  },
+  {
+   "from": "hopto-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# hopto-audit — HopTo/Hop-1 主张限定条件审计（garden-feasibility 00 号执行线）"
+  },
+  {
+   "from": "hydrogen-lcoh",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# hydrogen-lcoh — 绿氢电解槽 LCOH 统一测算器（garden-feasibility 11 号执行线）"
+  },
+  {
+   "from": "leo-constellation-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# leo-constellation-audit — 低轨星座公开数字核对（garden-feasibility 15 号执行线）"
+  },
+  {
+   "from": "minilidar-supply-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# minilidar-supply-audit — 微小型雷达供应链可及性审计（garden-feasibility 05 号执行线）"
+  },
+  {
+   "from": "node-chwirut-holdout",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- `node-registry-entry.json` — 并入 `evidence-schema` registry 脊柱的条目。"
+  },
+  {
+   "from": "node-chwirut-holdout",
+   "to": "frontier-breakthrough",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- 出处来自你账号已有仓 `frontier-breakthrough`（`data/` 与 `validation/chwirut-holdout-*.json`），非外部抓取。"
+  },
+  {
+   "from": "node-chwirut-holdout",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# node-chwirut-holdout — 生态第一个「真数据」金标准节点"
+  },
+  {
+   "from": "node-fatigue-surrogate",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# node-fatigue-surrogate — L2 金标准节点 #1"
+  },
+  {
+   "from": "observer-method-gardener",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Observer Method Gardener"
+  },
+  {
+   "from": "observer-method-gardener",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Observer Method Gardener"
+  },
+  {
+   "from": "observer-method-gardener",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Observer Method Gardener"
+  },
+  {
+   "from": "onefact",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# OneFact — API 契约单一事实源"
+  },
+  {
+   "from": "onefact",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# OneFact — API 契约单一事实源"
+  },
+  {
+   "from": "onefact",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- uses: yimeng2026/onefact@v1"
+  },
+  {
+   "from": "other-med-literature",
+   "to": "njmu-literature",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "本仓与 `njmu-literature`（南京医科大学）**完全隔离**：两边各自独立采集、独立存储、独立发布；不在本仓存放对方仓的任何文件，也不从本仓引用对方仓的内部路径。"
+  },
+  {
+   "from": "petro-bio-platform",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-bio-platform · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-bio-platform",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-bio-platform · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-co2-utilization",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-co2-utilization · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-co2-utilization",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-co2-utilization · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-crosswalk",
+   "to": "garden-crosswalk",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-crosswalk · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-crosswalk",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-crosswalk · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-crosswalk",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-crosswalk · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-crosswalk",
+   "to": "petro-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-crosswalk · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-crosswalk",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-crosswalk · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-dac-cu",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-dac-cu · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-dac-cu",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-dac-cu · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-geothermal",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-geothermal · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-geothermal",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-geothermal · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-green-h2-nh3",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-green-h2-nh3 · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-green-h2-nh3",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-green-h2-nh3 · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-index",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-index · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-index",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-index · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-lignin-aromatics",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-lignin-aromatics · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-lignin-aromatics",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-lignin-aromatics · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-mda",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-mda · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-mda",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-mda · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-mes-photosynthesis",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-mes-photosynthesis · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-mes-photosynthesis",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-mes-photosynthesis · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-metal-fuel",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-metal-fuel · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-metal-fuel",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-metal-fuel · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-plastic-recycling",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-plastic-recycling · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-plastic-recycling",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-plastic-recycling · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-registry",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-registry · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-registry",
+   "to": "petro-crosswalk",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- active：petro-templates / petro-registry / petro-crosswalk / petro-index（tier-0，4 仓）"
+  },
+  {
+   "from": "petro-registry",
+   "to": "petro-templates",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- active：petro-templates / petro-registry / petro-crosswalk / petro-index（tier-0，4 仓）"
+  },
+  {
+   "from": "petro-registry",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-registry · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-saf",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-saf · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-saf",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-saf · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-templates",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-templates · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-templates",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-templates · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-templates",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-templates · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-templates",
+   "to": "garden-templates",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-templates · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-templates",
+   "to": "petro-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-templates · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "petro-templates",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# petro-templates · 千界花园 P 系（石油替代 / Power-to-X）"
+  },
+  {
+   "from": "product-forge",
+   "to": "ai-revit-refactored",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "仓库是 monorepo：`core/` 放平台能力，`verticals/<行业>/` 放行业垂直。设计思路借鉴了 ai-revit-refactored 的“单一几何真相”和“证据门禁”，代码为独立实现。"
+  },
+  {
+   "from": "research-os",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- 上游：`TOE-SYLVA`（机制与局限）、`garden-feasibility`（尽调方法）、`evidence-schema`（证据口径）、`scholar-ip-kit`（前置检索）。"
+  },
+  {
+   "from": "research-os",
+   "to": "conformance-kit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "账号里已经有成熟的单点纪律：`garden-stage-gate` 管预注册与阶段门，`garden-feasibility/scouting` 管尽调与三门，`scholar-ip-kit` 管前置检索，`eviden"
+  },
+  {
+   "from": "research-os",
+   "to": "garden-stage-gate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "账号里已经有成熟的单点纪律：`garden-stage-gate` 管预注册与阶段门，`garden-feasibility/scouting` 管尽调与三门，`scholar-ip-kit` 管前置检索，`eviden"
+  },
+  {
+   "from": "research-os",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- 门户：`yimeng2026`（索引与关系规范）。"
+  },
+  {
+   "from": "ria-instruments",
+   "to": "garden-meta-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# ria-instruments"
+  },
+  {
+   "from": "ria-instruments",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# ria-instruments"
+  },
+  {
+   "from": "ria-instruments",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- 被审对象：`yimeng2026/TOE-SYLVA @ dfc8b037475d0487c2966b3afd03f0c473cb9f10`"
+  },
+  {
+   "from": "ria-lint",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "Callers (materials-ria-audit, evidence-schema) inject their own graph provenance so the receipt"
+  },
+  {
+   "from": "ria-lint",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# ria-lint"
+  },
+  {
+   "from": "scale-origination-killtest",
+   "to": "FLORA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "一个**窄、可证伪、机器可检**的前沿断言审计 pilot，模板取自 FLORA（中间层押注 + 独立零对照）与 `toe-nullcone-pilot`（REPORT + RUN_LOG + 可复算）。目标：把 TOE"
+  },
+  {
+   "from": "scale-origination-killtest",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# scale-origination-killtest"
+  },
+  {
+   "from": "score-universal-ir",
+   "to": "bloom-scores",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Score Universal IR"
+  },
+  {
+   "from": "score-universal-ir",
+   "to": "bloombloomgarden",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "`bloombloomgarden` 的 `provider-pool.ts`（借架构，不借代码）。它解决的正是\"手上有几把"
+  },
+  {
+   "from": "score-universal-ir",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Score Universal IR"
+  },
+  {
+   "from": "score-universal-ir",
+   "to": "garden-openbim-adapter",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Score Universal IR"
+  },
+  {
+   "from": "score-universal-ir",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Score Universal IR"
+  },
+  {
+   "from": "score-universal-ir",
+   "to": "seam-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# Score Universal IR"
+  },
+  {
+   "from": "seam-audit",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# seam-audit · 通用接缝审计器"
+  },
+  {
+   "from": "surgical-robot-audit",
+   "to": "garden-feasibility",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# surgical-robot-audit — 手术机器人临床主张审计 + Meta 分析引擎（garden-feasibility 12 号执行线）"
+  },
+  {
+   "from": "sylva-cnf-theory",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# sylva-cnf-theory"
+  },
+  {
+   "from": "sylva-compile-baseline",
+   "to": "garden-meta-audit",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# sylva-compile-baseline"
+  },
+  {
+   "from": "sylva-compile-baseline",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# sylva-compile-baseline"
+  },
+  {
+   "from": "sylva-ctia",
+   "to": "FLORA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- **RBAC + 防篡改审计日志**（4 角色最小权限；hash 链式 append-only，篡改可检测，复用 FLORA lineage 思想）。"
+  },
+  {
+   "from": "sylva-ctia",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# CTIA — Clinical Trial Integrity Audit（临床试验智能审计平台）"
+  },
+  {
+   "from": "sylva-ctia",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# CTIA — Clinical Trial Integrity Audit（临床试验智能审计平台）"
+  },
+  {
+   "from": "sylva-ctia",
+   "to": "sylva-sfra",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "本仓新增**同族审计器 MCIA**，把可证伪纪律从\"试验层\"延伸到\"营销主张层\"，与 `sylva-sfra`（统计法证层）合成完整 RIA 三层。"
+  },
+  {
+   "from": "sylva-ctia",
+   "to": "yimeng2026",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "- 详见根目录 `MCIA-INTEGRATION.md`。registry 脊柱在 `yimeng2026/evidence-schema` main。"
+  },
+  {
+   "from": "sylva-papers",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# sylva-papers"
+  },
+  {
+   "from": "sylva-proven-corpus",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# sylva-proven-corpus"
+  },
+  {
+   "from": "sylva-sfra",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# SFRA — Statistical Forensics Reliability Audit（统计法证可靠性审计）"
+  },
+  {
+   "from": "sylva-sfra",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# SFRA — Statistical Forensics Reliability Audit（统计法证可靠性审计）"
+  },
+  {
+   "from": "sylva-sva",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# SVA — Splicing Variant Audit（剪接变异效应审计）"
+  },
+  {
+   "from": "sylva-sva",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# SVA — Splicing Variant Audit（剪接变异效应审计）"
+  },
+  {
+   "from": "sylva-sva",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# SVA — Splicing Variant Audit（剪接变异效应审计）"
+  },
+  {
+   "from": "sylva-vea",
+   "to": "TOE-SYLVA",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# VEA — Variant Effect Audit（变异效应审计）"
+  },
+  {
+   "from": "sylva-vea",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# VEA — Variant Effect Audit（变异效应审计）"
+  },
+  {
+   "from": "sylva-vea",
+   "to": "garden-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# VEA — Variant Effect Audit（变异效应审计）"
+  },
+  {
+   "from": "toe-verification",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# toe-verification"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "PFE",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "见 [`TRAINING_CALIBRATION_REPORT.md`](TRAINING_CALIBRATION_REPORT.md)：用世界银行 265 国 × 1990–2022（≈43k 观测）对模型做经验标定，"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "evidence-schema",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 城乡发展模式层级组合与城市群动态仿真工程 (`urban_rural_cluster_sim`)"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-baserate",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "见 [`TRAINING_CALIBRATION_REPORT.md`](TRAINING_CALIBRATION_REPORT.md)：用世界银行 265 国 × 1990–2022（≈43k 观测）对模型做经验标定，"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-cea",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 城乡发展模式层级组合与城市群动态仿真工程 (`urban_rural_cluster_sim`)"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-forecast-null",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "见 [`TRAINING_CALIBRATION_REPORT.md`](TRAINING_CALIBRATION_REPORT.md)：用世界银行 265 国 × 1990–2022（≈43k 观测）对模型做经验标定，"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-null-registry",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 城乡发展模式层级组合与城市群动态仿真工程 (`urban_rural_cluster_sim`)"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-sim2real",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "见 [`TRAINING_CALIBRATION_REPORT.md`](TRAINING_CALIBRATION_REPORT.md)：用世界银行 265 国 × 1990–2022（≈43k 观测）对模型做经验标定，"
+  },
+  {
+   "from": "urban-rural-cluster-sim",
+   "to": "garden-simulator",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# 城乡发展模式层级组合与城市群动态仿真工程 (`urban_rural_cluster_sim`)"
+  },
+  {
+   "from": "vehicle-universal-ir",
+   "to": "score-universal-ir",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "## 架构（与 score-universal-ir 同构的解耦）"
+  },
+  {
+   "from": "yimeng2026.github.io",
+   "to": "garden-index",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# yimeng2026.github.io"
+  },
+  {
+   "from": "yimeng2026.github.io",
+   "to": "urban-rural-cluster-sim",
+   "kind": "ref",
+   "mentions": 1,
+   "sample": "# yimeng2026.github.io"
+  }
+ ]
+}

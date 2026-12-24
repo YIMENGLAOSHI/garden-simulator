@@ -120,7 +120,8 @@ def simulate_budget(nodes, edges, max_b=4):
     curve.append((0, len(eff0), None))
     for k in range(1, max_b + 1):
         eff = effectively_blocked(sim, edges)
-        cur_blocked = [b for b in blocked_nodes(sim) if sim[b]["state"] in ("waiting_data", "waiting_external")]
+        cur_blocked = [b for b in sorted(blocked_nodes(sim))
+                     if sim[b]["state"] in ("waiting_data", "waiting_external")]
         if not cur_blocked:
             break
         best = None
