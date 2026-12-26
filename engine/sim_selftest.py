@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """自检：小图上断言已知推导结果。体系对自己也生效——先证明引擎正确，再喂真实数据。"""
 import io
+import math
 import os
 
 import sim_engine as E
@@ -253,6 +254,66 @@ if os.path.exists(_tp):
     chk("triage_csv_row_count", len(_csvrows), len(_td.build()[0]))
     chk("triage_csv_no_archive_verdict",
         [r["repo"] for r in _csvrows if r["disposition"] == "ARCHIVE"], [])
+
+# ---------- SIM-002：残差归因 + 候选模型类比较 ----------
+# 这两条此前没有自检覆盖：分解能算、变点能找，但没人证明它算对；
+# 候选比较上线后如果只靠人工看报告，等于没门禁。
+import residual_attribution as _ra
+import model_class_compare as _mc
+
+# 分解：残差完全由参数通道解释 -> parameter 应占满，model_form 与 drift 应接近 0
+_sr = [0.1 * (i + 1) for i in range(20)]
+_dec = _ra.decompose(_sr, [[v] for v in _sr], [[0.0] for _ in _sr])
+chk("sim002_param_dominant", round(_dec["parameter"], 4), 1.0)
+chk("sim002_form_zero", round(_dec["model_form"], 4), 0.0)
+chk("sim002_drift_zero", round(_dec["state_drift"], 4), 0.0)
+
+# CUSUM：平稳序列不报警，阶跃必须报警
+_flat = [0.01 * ((i % 7) - 3) for i in range(40)]
+chk("sim002_cusum_flat_quiet", _ra.cusum(_flat, 0.5, 5.0), [])
+chk("sim002_cusum_step_fires", len(_ra.cusum([0.0] * 20 + [10.0] * 20, 0.5, 5.0)) >= 1, True)
+
+# 候选比较：确定性数据，真结构含 sin 项
+_sx = [0.1 * i for i in range(60)]
+_sy = [1.0 + 0.5 * t + 0.3 * math.sin(t) + 0.01 * ((-1) ** i) for i, t in enumerate(_sx)]
+_c3 = [{"id": "linear", "X": [[t] for t in _sx]},
+       {"id": "quadratic", "X": [[t, t * t] for t in _sx]},
+       {"id": "sine", "X": [[t, math.sin(t)] for t in _sx]}]
+_rc = _mc.compare(_sy, _c3, 1.0)
+chk("sim002_rank_picks_sine", _rc["best"], "sine")
+chk("sim002_rank_resolved", _rc["verdict"], "resolved")
+chk("sim002_rank_multi_flag",
+    len([f for f in _rc["flags"] if "multiple comparison" in f]), 1)
+chk("sim002_rank_scope_note", bool(_rc.get("scope_note")), True)
+
+# 同一设计矩阵的两个候选：不可分辨，不得点名赢家
+_id2 = _mc.compare(_sy, [{"id": "a", "X": [[t] for t in _sx]},
+                         {"id": "b", "X": [[t] for t in _sx]}], 1.0)
+chk("sim002_identical_indeterminate", _id2["verdict"], "indeterminate")
+chk("sim002_identical_delta_zero", _id2["delta"], 0.0)
+
+# 近共线列必须被排除，而不是给出巨大的假 delta（实测原始写法约 delta_logZ=9）
+_tiny = _mc.compare(_sy, [{"id": "lin", "X": [[t] for t in _sx]},
+                          {"id": "tiny", "X": [[t, 1e-6 * t * t] for t in _sx]}], 1.0)
+chk("sim002_near_singular_excluded", _tiny["verdict"], "insufficient_candidates")
+chk("sim002_near_singular_reasoned", len(_tiny["problems"]), 1)
+
+# y_pred 不给 n_params 必须拒绝：猜复杂度等于决定排名
+_np = _mc.compare([1.0] * 8, [{"id": "p", "y_pred": [1.0] * 8}])
+chk("sim002_ypred_needs_nparams", len(_np["problems"]), 1)
+
+# 混用 laplace 与 bic 不可比
+_mx = _mc.compare(_sy, [{"id": "lp", "X": [[t] for t in _sx]},
+                        {"id": "bc", "y_pred": [1.0 + 0.5 * t for t in _sx],
+                         "n_params": 2}], 1.0)
+chk("sim002_mixed_forms_incomparable", _mx["verdict"], "incomparable")
+
+# 中心化：列空间不变，RSS 只应有浮点级差异
+_o1 = _mc.compare(_sy, [{"id": "q", "X": [[t, t * t] for t in _sx]}], 1.0)
+_o2 = _mc.compare(_sy, [{"id": "q", "X": [[t, t * t] for t in _sx]}], 1.0, True)
+_r1, _r2 = _o1["candidates"][0]["rss"], _o2["candidates"][0]["rss"]
+chk("sim002_center_rss_same", abs(_r1 - _r2) / max(_r1, 1e-18) < 1e-9, True)
+chk("sim002_center_basis_label", _o2["basis"], "centered")
 
 print("\nselftest:", "PASS" if fail == 0 else "FAIL=%d" % fail)
 raise SystemExit(0 if fail == 0 else 1)
