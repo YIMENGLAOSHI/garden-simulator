@@ -40,8 +40,11 @@ data/graph.json        # 12-11 人工建模图：35 节点 + 依赖/契约边（
 data/struct_pairs.json # 166 结构同构对（GitHub API Jaccard）
 data/graph_live.json   # 实时收割图：136 节点（新鲜度/CI/归档，来自 GitHub API）
 data/edges_live.json   # 606 条 README 正文共引用边（自动收割，可复查）
+data/commits_live.json # 每仓最近 30 条提交缓存（支撑 --from-cache 离线 A/B 重算）
+ledger/dormant_triage.csv # 58 个休眠仓的处置分层台账（57 KEEP_LABELLED / 1 REVIEW / 0 归档）
 engine/sim_engine.py   # 规则引擎（阻塞传播/杠杆/失效传染/预算/合并）
-engine/sim_selftest.py # 50 断言（含环检测、渗流、敏感性、新鲜度/铺量识别 + 负向对照）
+engine/sim_selftest.py # 60 断言（含环检测、渗流、敏感性、新鲜度/铺量识别、休眠处置分层 + 负向对照）
+engine/triage_dormant.py # 休眠仓处置分层：只读本地快照，输出 ledger/dormant_triage.csv（默认不归档）
 engine/sim_run.py      # 建模图 → 推导 → docs/conclusions.md
 engine/harvest_live.py # GitHub API 收割节点状态（owner 从 remote 推断，不写死）
 engine/harvest_edges.py# README 共引用边收割（URL 内命中＝导航，正文命中＝引用）
@@ -160,10 +163,30 @@ python engine/harvest_live.py --from-cache data/commits_live.json            # �
 python engine/harvest_live.py --from-cache data/commits_live.json --no-sweep # 旧口径对照
 ```
 
-其余结论是**双峰**而非连续：真实活动 ≤2 天的 60 个仓、≥10 天没动的 54 个仓，
-中间（2–10 天）只有 8 个。也就是说账号约一半是"建号后只被铺量提交刷过"的休眠脚手架
-（最久 14.7 天：`sylva-sfra`；其次 14.5 天 `garden-imaging-audit`）。
-原先报的 `stale: 0` 是数据污染造成的假象，不是账号健康。
+分布还是**双峰**：≤2 天的 60 个仓、≥10 天没动的 54 个仓，中间（2–10 天）只有 8 个。
+
+### 但"约一半是休眠脚手架"这句是我自己加过头了（已按回）
+
+上面向读者解释 58 这个数字时，我写成了"账号约一半是建号后只被铺量提交刷过的**休眠脚手架**"。
+`engine/triage_dormant.py` 逐仓核过之后，**"脚手架"这半句不成立**：
+
+| 检查项 | 结果 |
+|---|---|
+| 窗口内真实提交为 0 的仓 | **0 个**（最少 1 条） |
+| 无语言标记（近空仓特征） | 0 个 |
+| 体积 <100 KB | 43 个——但这些是协议/审计仓，小是设计使然 |
+| 边数 ≤2（真正孤立） | 3 个，其中一个是主页仓 `YIMENGLAOSHI.github.io` |
+| 处置结论 | **KEEP_LABELLED 57 / REVIEW 1 / 归档 0** |
+
+两条同时说明它为什么会错：
+1. 休眠（>7 天无真实活动）是事实；空壳不是——每个仓在自己最近 30 条里都有非铺量提交。
+2. 反方向也不该用"边多"论证它们很重要：`analysis_live.md` 自己写着共引用图在双向导航下
+   **92.5% 互通，该数字不能用来论证依赖强度**。同一条证据链不能只在方便时讲。
+
+所以处置是：**一个都不归档**（归档对外可见且会停 CI，属难撤销操作，需逐条人工确认），
+也**不做批量 README 标注**——上一轮刚证明"账号级铺量提交"会污染活动信号，
+再推 58 个状态头提交就是亲手制造下一个假信号。标注只写进单文件台账
+`ledger/dormant_triage.csv`（阈值常量随 CSV 留痕）。
 
 边界：`unknown` 为 0 说明没有仓的最近 30 条提交全是自动化；API 失败时判定**回落**到
 `pushed_at` 但会在 `freshness_source` 标 `fallback_pushed_at`，不静默冒充实测。

@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
 """自检：小图上断言已知推导结果。体系对自己也生效——先证明引擎正确，再喂真实数据。"""
+import io
+import os
+
 import sim_engine as E
 
 # 合成图：A(waiting_data) --data--> B(open) --acceptance--> C(open)
@@ -214,6 +217,42 @@ chk("api_none_propagates", _hl.pick_real_push(None, _sw), (None, 0))
 # 关键：铺量仓必须被判 stale，而不是"刚刚"
 _s = _hl.classify_state(False, _d1, _iso(0.0), _now, stale_days=7)
 chk("swept_repo_now_stale", _s["state"], "stale")
+
+# ---------- 休眠仓处置分层（把"一半是脚手架"这句过度声称按回事实） ----------
+import triage_dormant as _td
+
+_row = lambda **kw: dict({"name": "x", "age_days": 11.0, "commits": [], "size_kb": 80,
+                          "language": "Python", "in_edges": 4, "out_edges": 2,
+                          "struct_twins": 0}, **kw)
+_sw_s = {"docs(readme): 铺量"}
+_s1 = _td.triage(_row(commits=[("2026-12-01T00:00:00Z", "feat: 真改动"),
+                               ("2026-12-25T00:00:00Z", "docs(readme): 铺量")]), _sw_s)
+chk("triage_has_real_activity_keeps", _s1["disposition"], "KEEP_LABELLED")
+chk("triage_counts_only_non_sweep", _s1["real_commits_in_window"], 1)
+chk("triage_last_real_skips_sweep", _s1["last_real"], "2026-12-01T00:00:00Z")
+_s2 = _td.triage(_row(commits=[("2026-12-25T00:00:00Z", "docs(readme): 铺量")]), _sw_s)
+chk("triage_all_sweep_needs_review", _s2["disposition"], "REVIEW")
+_s3 = _td.triage(_row(size_kb=5, commits=[("2026-12-01T00:00:00Z", "x")]), _sw_s)
+chk("triage_tiny_needs_review", _s3["disposition"], "REVIEW")
+_s4 = _td.triage(_row(name="someone.github.io", size_kb=5,
+                      commits=[("2026-12-01T00:00:00Z", "x")]), _sw_s)
+chk("triage_profile_repo_annotated", "小≠可删" in _s4["rationale"], True)
+_s5 = _td.triage(_row(struct_twins=3, in_edges=1, out_edges=1,
+                      commits=[("2026-12-01T00:00:00Z", "x")]), _sw_s)
+chk("triage_twin_isolated_merge", _s5["disposition"], "MERGE_CANDIDATE")
+_s6 = _td.triage(_row(struct_twins=3, in_edges=9, out_edges=4,
+                      commits=[("2026-12-01T00:00:00Z", "x")]), _sw_s)
+chk("triage_twin_connected_not_merge", _s6["disposition"], "KEEP_LABELLED")
+# 台账落盘后必须与分层结果一致（防止 CSV 与代码各说各话）
+import csv as _csv
+_tp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                   "ledger", "dormant_triage.csv")
+if os.path.exists(_tp):
+    with io.open(_tp, encoding="utf-8-sig") as _fh:
+        _csvrows = list(_csv.DictReader(_fh))
+    chk("triage_csv_row_count", len(_csvrows), len(_td.build()[0]))
+    chk("triage_csv_no_archive_verdict",
+        [r["repo"] for r in _csvrows if r["disposition"] == "ARCHIVE"], [])
 
 print("\nselftest:", "PASS" if fail == 0 else "FAIL=%d" % fail)
 raise SystemExit(0 if fail == 0 else 1)
