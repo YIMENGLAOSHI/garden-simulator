@@ -5,6 +5,13 @@ Three-way decomposition of simulation residuals into
     model_form / parameter / state_drift (unexplained) ,
 plus CUSUM changepoint detection on the unexplained channel.
 
+If the input carries a "candidates" list, engine/model_class_compare.py ranks those candidate model
+classes on the marginal-likelihood scale and reports whether these data separate them. That answers
+"which structural problem is it", which the decomposition cannot: the decomposition can say how much
+of the error is not a parameter problem, never which structure is more plausible. The comparison is
+"indeterminate" when the top-two gap falls below the decision threshold, and it is always conditional
+on the candidate list supplied.
+
 Pure standard library (no numpy). Input/output JSON. See protocols/residual_attribution.md.
 
     python engine/residual_attribution.py --input in.json --out report.json
@@ -150,7 +157,28 @@ def main():
     if dec["model_form"] > 0.5:
         flags.append("model_form dominant: retuning parameters cannot fix this; revise assumptions")
     if not flags:
-        flags.append("no dominant channel")
+        flags.append("no dominant variance channel")
+
+    # Optional: rank candidate model classes. Imported inside main on purpose - model_class_compare
+    # imports this module's ols, so a module-level import here would be circular.
+    cc = None
+    if d.get("candidates"):
+        import os
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from model_class_compare import compare as compare_candidates
+        cc = compare_candidates(y_obs, d["candidates"], d.get("decision_threshold", 1.0),
+                                bool(d.get("center_columns", False)))
+        v = cc.get("verdict")
+        if v == "resolved":
+            flags.append("candidate comparison resolved: %s leads by delta_logZ=%.3f, conditional on "
+                         "the %d candidate classes supplied"
+                         % (cc["best"], cc["delta"], len(cc.get("candidate_set") or [])))
+        elif v == "indeterminate":
+            flags.append("candidate comparison indeterminate: top two differ by delta_logZ=%.3f < "
+                         "threshold %.3f, so these data do not name a structural cause"
+                         % (cc["delta"], cc["decision_threshold"]))
+        else:
+            flags.append("candidate comparison gave no verdict (%s); see candidate_comparison" % v)
 
     report = {
         "protocol": "SIM-002",
@@ -168,7 +196,10 @@ def main():
                           else "calibration_state must be declared (normal|damaged); absence makes attribution meaningless"),
     }
 
-    with open(args.out, "w", encoding="utf-8") as f:
+    if cc is not None:
+        report["candidate_comparison"] = cc
+
+    with open(args.out, "w", encoding="utf-8", newline="\n") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0
