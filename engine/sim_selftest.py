@@ -149,5 +149,71 @@ except ValueError:
 chk("mode_default_is_any", E.effectively_blocked(bn, be),
     E.effectively_blocked(bn, be, "any"))
 
+# ---------- 新鲜度判定（harvest_live.classify_state，修 round(None) 崩溃） ----------
+import time as _t
+import harvest_live as _hl
+
+import calendar as _cal
+_now = _cal.timegm(_t.strptime("2026-12-26T00:00:00Z", "%Y-%m-%dT%H:%M:%SZ"))
+# 基准时刻必须与用例日期同源：曾因随手写死 1766000000（实为 2025-12-17）
+# 让 2026 年的日期全变成"未来"，stale 判定集体失效。
+
+
+def _iso(days):
+    return _t.strftime("%Y-%m-%dT%H:%M:%SZ", _t.gmtime(_now - days * 86400))
+
+
+chk("stale_by_real_commit", _hl.classify_state(False, _iso(200), _iso(0.0), _now)["state"],
+    "stale")
+chk("fresh_commit_open", _hl.classify_state(False, _iso(3), _iso(0.0), _now)["state"], "open")
+# 关键回归：pushed_at 被批量 ci: 提交刷新成"刚刚"，真提交很久以前 -> 必须判 stale
+chk("ci_push_disguise_detected",
+    _hl.classify_state(False, _iso(200), _iso(0.0), _now)["state"] != "open", True)
+_ns = _hl.classify_state(False, "NO_SIGNAL", _iso(0.0), _now)
+chk("all_ci_only_unknown", _ns["state"], "unknown")
+chk("all_ci_only_age_is_none", _ns["real_age"], None)
+chk("no_signal_source_tag", _ns["source"], "no_signal")
+chk("archived_wins_over_age", _hl.classify_state(True, None, _iso(0.0), _now)["state"],
+    "archived")
+_fb = _hl.classify_state(False, None, _iso(0.0), _now)
+chk("api_fail_falls_back_but_tagged", _fb["source"], "fallback_pushed_at")
+chk("unparseable_date_unknown",
+    _hl.classify_state(False, "not-a-date", _iso(1), _now)["state"], "unknown")
+chk("threshold_moves_verdict",
+    _hl.classify_state(False, _iso(20), _iso(0.0), _now, stale_days=30)["state"], "open")
+
+# ---------- 账号级铺量识别（ci: 前缀法漏掉的那一类） ----------
+_by_repo = {
+    "a": [("2026-12-25T00:00:00Z", "docs(readme): 统一状态头"),
+          ("2026-12-24T20:00:00Z", "ci: GHCR 快照"),
+          ("2026-11-01T00:00:00Z", "feat: 真实改动 A")],
+    "b": [("2026-12-25T00:00:00Z", "docs(readme): 统一状态头"),
+          ("2026-12-24T20:00:00Z", "ci: GHCR 快照")],
+    "c": [("2026-12-25T00:00:00Z", "docs(readme): 统一状态头"),
+          ("2026-10-05T00:00:00Z", "fix: 真实改动 C")],
+    "d": [("2026-12-20T00:00:00Z", "docs(readme): 只有三个仓用"),
+          ("2026-12-01T00:00:00Z", "chore: 独立改动")],
+}
+_sw, _cut, _hits = _hl.sweep_messages(_by_repo, min_share=0.5, min_repos=2)
+chk("sweep_threshold_counts_repos", _cut, 2)
+chk("sweep_detected", "docs(readme): 统一状态头" in _sw, True)
+chk("sweep_not_confused_with_solo", "chore: 独立改动" in _sw, False)
+chk("sweep_stats_recorded", _hits.get("docs(readme): 统一状态头"), 3)
+chk("sweep_single_repo_ignored", "docs(readme): 只有三个仓用" in _sw, False)
+
+_d1, _sk1 = _hl.pick_real_push(_by_repo["a"], _sw)
+chk("picks_last_non_sweep_commit", _d1, "2026-11-01T00:00:00Z")
+chk("skips_both_kinds", _sk1, 2)
+_d2, _sk2 = _hl.pick_real_push(_by_repo["b"], _sw)
+chk("all_automation_is_no_signal", _d2, "NO_SIGNAL")
+# 未达阈值的相似消息**不算**铺量：d 仓取到的应是它自己最新那条（2026-12-20）
+_d4, _sk4 = _hl.pick_real_push(_by_repo["d"], _sw)
+chk("non_sweep_message_counts_as_activity", _d4, "2026-12-20T00:00:00Z")
+chk("non_sweep_nothing_skipped", _sk4, 0)
+chk("api_none_propagates", _hl.pick_real_push(None, _sw), (None, 0))
+# 关键：铺量仓必须被判 stale，而不是"刚刚"
+_s = _hl.classify_state(False, _d1, _iso(0.0), _now, stale_days=7)
+chk("swept_repo_now_stale", _s["state"], "stale")
+
 print("\nselftest:", "PASS" if fail == 0 else "FAIL=%d" % fail)
 raise SystemExit(0 if fail == 0 else 1)

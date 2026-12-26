@@ -38,10 +38,10 @@
 ```
 data/graph.json        # 12-11 人工建模图：35 节点 + 依赖/契约边（C1-C5）
 data/struct_pairs.json # 166 结构同构对（GitHub API Jaccard）
-data/graph_live.json   # 实时收割图：134 节点（新鲜度/CI/归档，来自 GitHub API）
+data/graph_live.json   # 实时收割图：136 节点（新鲜度/CI/归档，来自 GitHub API）
 data/edges_live.json   # 606 条 README 正文共引用边（自动收割，可复查）
 engine/sim_engine.py   # 规则引擎（阻塞传播/杠杆/失效传染/预算/合并）
-engine/sim_selftest.py # 22 断言（含环检测、渗流、敏感性 + 负向对照）
+engine/sim_selftest.py # 50 断言（含环检测、渗流、敏感性、新鲜度/铺量识别 + 负向对照）
 engine/sim_run.py      # 建模图 → 推导 → docs/conclusions.md
 engine/harvest_live.py # GitHub API 收割节点状态（owner 从 remote 推断，不写死）
 engine/harvest_edges.py# README 共引用边收割（URL 内命中＝导航，正文命中＝引用）
@@ -104,8 +104,70 @@ docs/analysis_live.md  # 实时图上的三项分析
 cd engine && python3 sim_selftest.py
 ```
 
-**未在本机验证**：
-- `engine/sim_run.py`、`sim_bet.py`、`sim_cf.py`、`sim_graph.py`、`sim_spill.py` 把输入/输出目录硬编码为 Windows 路径 `D:\Synthesis\garden_data`，Linux 下无法直接运行，**未在本机验证**；本机只验证了自检与纯函数部分。
+**已修正的过度声称（保留原文与修正记录）**：
+- 此处曾写"`sim_run.py` 等把输入/输出硬编码为 `D:\Synthesis\garden_data`，Linux 无法运行，
+  未在本机验证"。**该缺陷已修**：目录改为默认仓内 `data/`，可用 `GARDEN_DATA` / `GARDEN_DOC`
+  覆盖；结论文档改写入仓内 `docs/conclusions.md`（不再写到工作区外的绝对路径）。
+- 同一轮还修掉一个**确定性缺陷**：`simulate_budget` 的贪心候选来自 set 迭代，
+  结果随 `PYTHONHASHSEED` 变化。改为 `sorted()` 后，seed 0/1/7/42 四种哈希种子复跑
+  输出 sha 完全一致（这条有自检断言钉住）。
+
+## 账号新鲜度：一次"0 stale"假信号的追查
+
+`pushed_at` **不能**用来判断仓库是否活跃：本账号做过多轮**账号级批量提交**，
+它们把 115+ 个仓的 `pushed_at` 刷成"刚刚"，但**不代表那些仓有活动**。
+
+第一版按消息前缀 `ci:` 过滤，改完仍然得到 `stale: 0`。原因是前缀黑名单治不干净——
+同一批铺量里还有 `docs(license):` 与 `docs(readme):` 开头的：
+
+| 铺量提交（按覆盖仓数） | 仓数 |
+|---|---|
+| `ci: GHCR 容器快照（全账号发布计划）` | 115 |
+| `ci: GHCR 容器发布工作流` / `ci: dockerignore` | 115 / 115 |
+| `docs(license): 版权行统一为「人名 + 机构」署名式` | 95 |
+| `docs(readme): 链接与状态头修缮（账号改名后遗留）` | 84 |
+| `docs(license): 版权行账号名改为现名` | 64 |
+| `docs(readme): refresh real status, ...` | 58 |
+| `docs: complete license text` | 53 |
+
+所以判据改成**数据驱动**（`sweep_messages()`）：同一条提交信息覆盖
+≥ `max(min_repos, ceil(min_share × 仓数))` 个仓即判为自动化铺量，不计入活动；
+阈值与命中清单写进快照的 `sweep_detection` 字段，换阈值即换结论，因此必须留痕。
+共跳过 **540 条**自动化提交（每仓最近 30 条口径）。
+
+修正后的真实分布（阈值 7 天，`GARDEN_STALE_DAYS` 可覆盖；每仓取最近 30 条提交，
+`GARDEN_COMMIT_PAGES` 可覆盖，两个口径都写进快照）：
+
+| 状态 | 仓数 |
+|---|---|
+| open（≤7 天有真实活动） | 64 |
+| **stale（>7 天无真实活动）** | **58** |
+| archived | 14 |
+| unknown | 0 |
+
+**A/B 对照（同一天、同一份提交缓存，只换判据）**——这才是有效对照：直接比两次联网结果
+分不清差异来自判据还是"这两天真有提交"。用 `--from-cache` 重算：
+
+| 判据 | open | stale |
+|---|---|---|
+| 仅按 `ci:` 前缀过滤（旧口径） | 122 | **0** |
+| 铺量识别（新口径，阈值 31 仓） | 64 | **58** |
+
+即 **58 个仓被旧口径误判为新鲜**。复现命令：
+
+```
+python engine/harvest_live.py --from-cache data/commits_live.json            # 新口径
+python engine/harvest_live.py --from-cache data/commits_live.json --no-sweep # 旧口径对照
+```
+
+其余结论是**双峰**而非连续：真实活动 ≤2 天的 60 个仓、≥10 天没动的 54 个仓，
+中间（2–10 天）只有 8 个。也就是说账号约一半是"建号后只被铺量提交刷过"的休眠脚手架
+（最久 14.7 天：`sylva-sfra`；其次 14.5 天 `garden-imaging-audit`）。
+原先报的 `stale: 0` 是数据污染造成的假象，不是账号健康。
+
+边界：`unknown` 为 0 说明没有仓的最近 30 条提交全是自动化；API 失败时判定**回落**到
+`pushed_at` 但会在 `freshness_source` 标 `fallback_pushed_at`，不静默冒充实测。
+
 
 ## 🔗 关联项目（千界花园）
 
