@@ -1,0 +1,23 @@
+{
+  "case_id": "synthetic-wiring-example",
+  "_warning": "合成算例，只演示字段与判定路径，不是物理结论；真值来自解析函数，不是实测。",
+  "quantity": "probe_temperature",
+  "unit": "K",
+  "x": [0.0, 0.5, 1.0],
+  "model_forms": {
+    "linear_closure": {
+      "predictions": [1.0, 1.5, 2.0],
+      "basis": "一阶闭合，假定梯度在单元内恒定"
+    },
+    "quadratic_closure": {
+      "predictions": [1.0, 1.25, 2.0],
+      "basis": "二阶闭合，保留曲率项"
+    }
+  },
+  "reference": {
+    "source": "analytic: T(t) = 1 + t^2 在 t in [0,1] 上取点，由解析式直接计算",
+    "predictions": [1.0, 1.25, 2.0]
+  },
+  "model_form_tolerance": 0.3,
+  "tolerance_basis": "示例值，仅用于演示参数主导分支；真实容差必须由使用该结论的人按量纲与后果给出，本仓库不提供默认值"
+}
